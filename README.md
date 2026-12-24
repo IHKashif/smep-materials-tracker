@@ -13,6 +13,8 @@ project and is not affiliated with IOM, UNHCR or WFP.**
 
 **Live dashboard:** https://ihkashif.github.io/smep-materials-tracker/
 
+**Interactive demo:** https://ihkashif.github.io/smep-materials-tracker/app/ (sign in with a demo email for any of the five roles)
+
 ![Dashboard](docs/screenshot.png)
 
 ## What it shows
@@ -22,6 +24,23 @@ project and is not affiliated with IOM, UNHCR or WFP.**
 - **Business rules:** project progress, cost against plan, a stock ledger rebuilt from every movement, approval times, partial deliveries and purchase order status.
 - **Automation:** the daily approval digest, minimum-stock alerts and follow-up requests, plus a GitHub Actions workflow that tests the code, runs the pipeline and publishes the dashboard.
 - **Forecasting:** when each warehouse item will run out, compared with the restock lead time measured from the data.
+- **A working, role-based UI:** sign in with a demo email and use the system as a site engineer, project engineer, warehouse, supply chain or admin user.
+
+## Interactive demo
+
+Each email opens a different role with its own dashboard and functions, as in the original system:
+
+| Demo email | Role | What to try |
+|---|---|---|
+| zahid.hasan@smep.example | Site engineer | Fill in the site diary, request materials, confirm deliveries, return or transfer leftovers |
+| sabrina.chowdhury@smep.example | Project engineer | Approve or reject requests, compare plan and actual, create a project with weighted activities and a BOQ |
+| delwar.hossain@smep.example | Warehouse | Dispatch approved requests (a partial dispatch creates a follow-up request), restock items below minimum, run a stock take |
+| monir.hossain@smep.example | Supply chain | Approve restock requests, dispatch them from purchase orders, add purchase orders, items and suppliers |
+| tanvir.ahmed@smep.example | Admin | See all users, projects and requests; press Next day to send the daily approval digest |
+
+Each dashboard has a short list of things to try that ticks off as you go. The demo
+runs entirely in the browser on the same fictional data, applies the same rules as the
+pipeline, and keeps changes in your browser only ("Reset demo" restores the sample).
 
 ## The system it models
 
@@ -94,7 +113,12 @@ python -m smep.pipeline --generate   # build the data and everything after it
 python -m pytest -q                  # run the tests
 ```
 
-Open `docs/index.html` in a browser to see the dashboard.
+To see the dashboard and the interactive demo locally, serve the `docs` folder and open
+http://localhost:8000 (the demo loads its data with `fetch`, which browsers block for files opened directly):
+
+```bash
+python -m http.server -d docs
+```
 
 ## Repository layout
 
@@ -111,6 +135,7 @@ smep/
 tests/           pytest suite
 data/            raw JSON, flat CSV tables and outputs
 docs/            dashboard published to GitHub Pages
+docs/app/        interactive role-based demo (HTML + JavaScript)
 ```
 
 ## About

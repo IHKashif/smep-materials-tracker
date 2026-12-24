@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "exported_on": "2019-07-31",
+    "source": "SMEP materials tracker (fictional data)"
+  },
+  "records": [
+    {
+      "email": "tanvir.ahmed@smep.example",
+      "name": "Tanvir Ahmed",
+      "role": "admin",
+      "projects": []
+    },
+    {
+      "email": "mahmudur.rahman@smep.example",
+      "name": "Mahmudur Rahman",
+      "role": "project_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-001",
+          "role_on_project": "project_engineer"
+        },
+        {
+          "project_no": "SMEP-P-005",
+          "role_on_project": "project_engineer"
+        },
+        {
+          "project_no": "SMEP-P-009",
+          "role_on_project": "project_engineer"
+        },
+        {
+          "project_no": "SMEP-P-013",
+          "role_on_project": "project_engineer"
+        }
+      ]
+    },
+    {
+      "email": "sabrina.chowdhury@smep.example",
+      "name": "Sabrina Chowdhury",
+      "role": "project_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-002",
+          "role_on_project": "project_engineer"
+        },
+        {
+          "project_no": "SMEP-P-006",
+          "role_on_project": "project_engineer"
+        },
+        {
+          "project_no": "SMEP-P-010",
+          "role_on_project": "project_engineer"
+        },
+        {
+          "project_no": "SMEP-P-014",
+          "role_on_project": "project_engineer"
+        }
+      ]
+    },
+    {
+      "email": "kamrul.hasan@smep.example",
+      "name": "Kamrul Hasan",
+      "role": "project_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-003",
+          "role_on_project": "project_engineer"
+        },
+        {
+          "project_no": "SMEP-P-007",
+          "role_on_project": "project_engineer"
+        },
+        {
+          "project_no": "SMEP-P-011",
+          "role_on_project": "project_engineer"
+        }
+      ]
+    },
+    {
+      "email": "nusrat.jahan@smep.example",
+      "name": "Nusrat Jahan",
+      "role": "project_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-004",
+          "role_on_project": "project_engineer"
+        },
+        {
+          "project_no": "SMEP-P-008",
+          "role_on_project": "project_engineer"
+        },
+        {
+          "project_no": "SMEP-P-012",
+          "role_on_project": "project_engineer"
+        }
+      ]
+    },
+    {
+      "email": "arif.hossain@smep.example",
+      "name": "Arif Hossain",
+      "role": "construction_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-001",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-006",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-011",
+          "role_on_project": "site_engineer"
+        }
+      ]
+    },
+    {
+      "email": "mitu.akter@smep.example",
+      "name": "Mitu Akter",
+      "role": "construction_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-005",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-010",
+          "role_on_project": "site_engineer"
+        }
+      ]
+    },
+    {
+      "email": "sohel.rana@smep.example",
+      "name": "Sohel Rana",
+      "role": "construction_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-002",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-007",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-012",
+          "role_on_project": "site_engineer"
+        }
+      ]
+    },
+    {
+      "email": "taslima.khatun@smep.example",
+      "name": "Taslima Khatun",
+      "role": "construction_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-001",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-006",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-011",
+          "role_on_project": "site_engineer"
+        }
+      ]
+    },
+    {
+      "email": "imran.kabir@smep.example",
+      "name": "Imran Kabir",
+      "role": "construction_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-003",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-008",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-013",
+          "role_on_project": "site_engineer"
+        }
+      ]
+    },
+    {
+      "email": "rumana.parvin@smep.example",
+      "name": "Rumana Parvin",
+      "role": "construction_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-002",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-007",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-012",
+          "role_on_project": "site_engineer"
+        }
+      ]
+    },
+    {
+      "email": "zahid.hasan@smep.example",
+      "name": "Zahid Hasan",
+      "role": "construction_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-004",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-009",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-014",
+          "role_on_project": "site_engineer"
+        }
+      ]
+    },
+    {
+      "email": "shapla.das@smep.example",
+      "name": "Shapla Das",
+      "role": "construction_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-003",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-008",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-013",
+          "role_on_project": "site_engineer"
+        }
+      ]
+    },
+    {
+      "email": "habibur.rahman@smep.example",
+      "name": "Habibur Rahman",
+      "role": "construction_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-005",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-010",
+          "role_on_project": "site_engineer"
+        }
+      ]
+    },
+    {
+      "email": "lima.begum@smep.example",
+      "name": "Lima Begum",
+      "role": "construction_engineer",
+      "projects": [
+        {
+          "project_no": "SMEP-P-004",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-009",
+          "role_on_project": "site_engineer"
+        },
+        {
+          "project_no": "SMEP-P-014",
+          "role_on_project": "site_engineer"
+        }
+      ]
+    },
+    {
+      "email": "monir.hossain@smep.example",
+      "name": "Monir Hossain",
+      "role": "supply_chain",
+      "projects": []
+    },
+    {
+      "email": "rehana.akter@smep.example",
+      "name": "Rehana Akter",
+      "role": "supply_chain",
+      "projects": []
+    },
+    {
+      "email": "delwar.hossain@smep.example",
+      "name": "Delwar Hossain",
+      "role": "warehouse",
+      "projects": []
+    },
+    {
+      "email": "popy.sarkar@smep.example",
+      "name": "Popy Sarkar",
+      "role": "warehouse",
+      "projects": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "exported_on": "2019-07-31",
+    "source": "SMEP materials tracker (fictional data)"
+  },
+  "records": [
+    {
+      "supplier_id": "SUP-01",
+      "name": "Karnaphuli Builders Supply Ltd",
+      "email": "sales@karnaphuli.example",
+      "phone": "+880 1700 000101",
+      "contact_person": "Abdul Karim"
+    },
+    {
+      "supplier_id": "SUP-02",
+      "name": "Teknaf Stone and Aggregates",
+      "email": "orders@teknafstone.example",
+      "phone": "+880 1700 000102",
+      "contact_person": "Nasrin Sultana"
+    },
+    {
+      "supplier_id": "SUP-03",
+      "name": "Chattogram Steel Traders",
+      "email": "info@ctgsteel.example",
+      "phone": "+880 1700 000103",
+      "contact_person": "Rafiqul Islam"
+    },
+    {
+      "supplier_id": "SUP-04",
+      "name": "Bay Geo-Textiles Co.",
+      "email": "contact@baygeo.example",
+      "phone": "+880 1700 000104",
+      "contact_person": "Farhana Begum"
+    },
+    {
+      "supplier_id": "SUP-05",
+      "name": "Ukhia Brick Fields",
+      "email": "bricks@ukhiabf.example",
+      "phone": "+880 1700 000105",
+      "contact_person": "Jamal Uddin"
+    },
+    {
+      "supplier_id": "SUP-06",
+      "name": "Coastal Precast Concrete",
+      "email": "sales@coastalprecast.example",
+      "phone": "+880 1700 000106",
+      "contact_person": "Shirin Akter"
+    }
+  ]
+}

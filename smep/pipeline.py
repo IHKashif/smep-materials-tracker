@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import shutil
 from datetime import date
 from pathlib import Path
 
@@ -59,6 +60,10 @@ def run(regenerate: bool = False) -> dict:
     (OUTPUTS / "outbox" / f"approval_digest_{as_of.isoformat()}.txt").write_text(digest + "\n")
 
     report.build(DOCS, as_of, t, outputs, digest, manifest)
+    app_data = DOCS / "app" / "data"  # the interactive demo reads the same JSON exports
+    app_data.mkdir(parents=True, exist_ok=True)
+    for f in RAW.glob("*.json"):
+        shutil.copy(f, app_data / f.name)
 
     n_err = int((findings["severity"] == "error").sum())
     print(f"As of {as_of}: {len(manifest)} tables, {int(manifest['rows'].sum())} rows; "

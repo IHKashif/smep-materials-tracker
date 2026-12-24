@@ -1,0 +1,888 @@
+{
+  "meta": {
+    "exported_on": "2019-07-31",
+    "source": "SMEP materials tracker (fictional data)"
+  },
+  "records": {
+    "name": "Maduchara Engineering Hub",
+    "opening_date": "2019-03-03",
+    "stock": [
+      {
+        "item_id": "IT-001",
+        "unit": "bag",
+        "min_level": 400,
+        "opening_balance": 1200.0,
+        "system_balance": 615.0
+      },
+      {
+        "item_id": "IT-002",
+        "unit": "1000 pcs",
+        "min_level": 25,
+        "opening_balance": 75.0,
+        "system_balance": 9.0
+      },
+      {
+        "item_id": "IT-003",
+        "unit": "m3",
+        "min_level": 60,
+        "opening_balance": 180.0,
+        "system_balance": 93.0
+      },
+      {
+        "item_id": "IT-004",
+        "unit": "m3",
+        "min_level": 60,
+        "opening_balance": 180.0,
+        "system_balance": 182.0
+      },
+      {
+        "item_id": "IT-005",
+        "unit": "pcs",
+        "min_level": 60,
+        "opening_balance": 180.0,
+        "system_balance": 133.0
+      },
+      {
+        "item_id": "IT-006",
+        "unit": "pcs",
+        "min_level": 1500,
+        "opening_balance": 4500.0,
+        "system_balance": 2481.0
+      },
+      {
+        "item_id": "IT-007",
+        "unit": "pcs",
+        "min_level": 300,
+        "opening_balance": 900.0,
+        "system_balance": 422.0
+      },
+      {
+        "item_id": "IT-008",
+        "unit": "kg",
+        "min_level": 1500,
+        "opening_balance": 4500.0,
+        "system_balance": 3199.0
+      },
+      {
+        "item_id": "IT-009",
+        "unit": "m",
+        "min_level": 20,
+        "opening_balance": 60.0,
+        "system_balance": 60.0
+      },
+      {
+        "item_id": "IT-010",
+        "unit": "pcs",
+        "min_level": 1000,
+        "opening_balance": 3000.0,
+        "system_balance": 1337.0
+      },
+      {
+        "item_id": "IT-011",
+        "unit": "m2",
+        "min_level": 600,
+        "opening_balance": 1800.0,
+        "system_balance": 854.0
+      },
+      {
+        "item_id": "IT-012",
+        "unit": "m3",
+        "min_level": 60,
+        "opening_balance": 180.0,
+        "system_balance": 110.0
+      }
+    ],
+    "stock_takes": [
+      {
+        "stock_take_id": "ST-001",
+        "date": "2019-03-16",
+        "counted_by": "delwar.hossain@smep.example",
+        "lines": [
+          {
+            "item_id": "IT-001",
+            "unit": "bag",
+            "system_qty": 1200.0,
+            "counted_qty": 1200.0
+          },
+          {
+            "item_id": "IT-002",
+            "unit": "1000 pcs",
+            "system_qty": 75.0,
+            "counted_qty": 75.0
+          },
+          {
+            "item_id": "IT-003",
+            "unit": "m3",
+            "system_qty": 180.0,
+            "counted_qty": 180.0
+          },
+          {
+            "item_id": "IT-004",
+            "unit": "m3",
+            "system_qty": 160.0,
+            "counted_qty": 159.0
+          },
+          {
+            "item_id": "IT-005",
+            "unit": "pcs",
+            "system_qty": 160.0,
+            "counted_qty": 160.0
+          },
+          {
+            "item_id": "IT-006",
+            "unit": "pcs",
+            "system_qty": 3450.0,
+            "counted_qty": 3450.0
+          },
+          {
+            "item_id": "IT-007",
+            "unit": "pcs",
+            "system_qty": 900.0,
+            "counted_qty": 900.0
+          },
+          {
+            "item_id": "IT-008",
+            "unit": "kg",
+            "system_qty": 4500.0,
+            "counted_qty": 4480.0
+          },
+          {
+            "item_id": "IT-009",
+            "unit": "m",
+            "system_qty": 60.0,
+            "counted_qty": 60.0
+          },
+          {
+            "item_id": "IT-010",
+            "unit": "pcs",
+            "system_qty": 2740.0,
+            "counted_qty": 2740.0
+          },
+          {
+            "item_id": "IT-011",
+            "unit": "m2",
+            "system_qty": 1800.0,
+            "counted_qty": 1800.0
+          },
+          {
+            "item_id": "IT-012",
+            "unit": "m3",
+            "system_qty": 180.0,
+            "counted_qty": 180.0
+          }
+        ]
+      },
+      {
+        "stock_take_id": "ST-002",
+        "date": "2019-03-30",
+        "counted_by": "delwar.hossain@smep.example",
+        "lines": [
+          {
+            "item_id": "IT-001",
+            "unit": "bag",
+            "system_qty": 965.0,
+            "counted_qty": 965.0
+          },
+          {
+            "item_id": "IT-002",
+            "unit": "1000 pcs",
+            "system_qty": 15.0,
+            "counted_qty": 15.0
+          },
+          {
+            "item_id": "IT-003",
+            "unit": "m3",
+            "system_qty": 100.0,
+            "counted_qty": 100.0
+          },
+          {
+            "item_id": "IT-004",
+            "unit": "m3",
+            "system_qty": 16.0,
+            "counted_qty": 16.0
+          },
+          {
+            "item_id": "IT-005",
+            "unit": "pcs",
+            "system_qty": 50.0,
+            "counted_qty": 50.0
+          },
+          {
+            "item_id": "IT-006",
+            "unit": "pcs",
+            "system_qty": 3450.0,
+            "counted_qty": 3450.0
+          },
+          {
+            "item_id": "IT-007",
+            "unit": "pcs",
+            "system_qty": 900.0,
+            "counted_qty": 900.0
+          },
+          {
+            "item_id": "IT-008",
+            "unit": "kg",
+            "system_qty": 1930.0,
+            "counted_qty": 1930.0
+          },
+          {
+            "item_id": "IT-009",
+            "unit": "m",
+            "system_qty": 60.0,
+            "counted_qty": 60.0
+          },
+          {
+            "item_id": "IT-010",
+            "unit": "pcs",
+            "system_qty": 2740.0,
+            "counted_qty": 2709.0
+          },
+          {
+            "item_id": "IT-011",
+            "unit": "m2",
+            "system_qty": 1800.0,
+            "counted_qty": 1800.0
+          },
+          {
+            "item_id": "IT-012",
+            "unit": "m3",
+            "system_qty": 160.0,
+            "counted_qty": 160.0
+          }
+        ]
+      },
+      {
+        "stock_take_id": "ST-003",
+        "date": "2019-04-13",
+        "counted_by": "popy.sarkar@smep.example",
+        "lines": [
+          {
+            "item_id": "IT-001",
+            "unit": "bag",
+            "system_qty": 965.0,
+            "counted_qty": 949.0
+          },
+          {
+            "item_id": "IT-002",
+            "unit": "1000 pcs",
+            "system_qty": 75.0,
+            "counted_qty": 75.0
+          },
+          {
+            "item_id": "IT-003",
+            "unit": "m3",
+            "system_qty": 100.0,
+            "counted_qty": 100.0
+          },
+          {
+            "item_id": "IT-004",
+            "unit": "m3",
+            "system_qty": 0.0,
+            "counted_qty": 0.0
+          },
+          {
+            "item_id": "IT-005",
+            "unit": "pcs",
+            "system_qty": 0.0,
+            "counted_qty": 0.0
+          },
+          {
+            "item_id": "IT-006",
+            "unit": "pcs",
+            "system_qty": 2970.0,
+            "counted_qty": 2970.0
+          },
+          {
+            "item_id": "IT-007",
+            "unit": "pcs",
+            "system_qty": 420.0,
+            "counted_qty": 420.0
+          },
+          {
+            "item_id": "IT-008",
+            "unit": "kg",
+            "system_qty": 1930.0,
+            "counted_qty": 1925.0
+          },
+          {
+            "item_id": "IT-009",
+            "unit": "m",
+            "system_qty": 45.0,
+            "counted_qty": 45.0
+          },
+          {
+            "item_id": "IT-010",
+            "unit": "pcs",
+            "system_qty": 2709.0,
+            "counted_qty": 2709.0
+          },
+          {
+            "item_id": "IT-011",
+            "unit": "m2",
+            "system_qty": 750.0,
+            "counted_qty": 750.0
+          },
+          {
+            "item_id": "IT-012",
+            "unit": "m3",
+            "system_qty": 60.0,
+            "counted_qty": 60.0
+          }
+        ]
+      },
+      {
+        "stock_take_id": "ST-004",
+        "date": "2019-04-27",
+        "counted_by": "popy.sarkar@smep.example",
+        "lines": [
+          {
+            "item_id": "IT-001",
+            "unit": "bag",
+            "system_qty": 699.0,
+            "counted_qty": 699.0
+          },
+          {
+            "item_id": "IT-002",
+            "unit": "1000 pcs",
+            "system_qty": 75.0,
+            "counted_qty": 75.0
+          },
+          {
+            "item_id": "IT-003",
+            "unit": "m3",
+            "system_qty": 51.0,
+            "counted_qty": 51.0
+          },
+          {
+            "item_id": "IT-004",
+            "unit": "m3",
+            "system_qty": 0.0,
+            "counted_qty": 0.0
+          },
+          {
+            "item_id": "IT-005",
+            "unit": "pcs",
+            "system_qty": 28.0,
+            "counted_qty": 28.0
+          },
+          {
+            "item_id": "IT-006",
+            "unit": "pcs",
+            "system_qty": 4455.0,
+            "counted_qty": 4455.0
+          },
+          {
+            "item_id": "IT-007",
+            "unit": "pcs",
+            "system_qty": 420.0,
+            "counted_qty": 420.0
+          },
+          {
+            "item_id": "IT-008",
+            "unit": "kg",
+            "system_qty": 4545.0,
+            "counted_qty": 4545.0
+          },
+          {
+            "item_id": "IT-009",
+            "unit": "m",
+            "system_qty": 5.0,
+            "counted_qty": 5.0
+          },
+          {
+            "item_id": "IT-010",
+            "unit": "pcs",
+            "system_qty": 2274.0,
+            "counted_qty": 2281.0
+          },
+          {
+            "item_id": "IT-011",
+            "unit": "m2",
+            "system_qty": 750.0,
+            "counted_qty": 750.0
+          },
+          {
+            "item_id": "IT-012",
+            "unit": "m3",
+            "system_qty": 0.0,
+            "counted_qty": 0.0
+          }
+        ]
+      },
+      {
+        "stock_take_id": "ST-005",
+        "date": "2019-05-11",
+        "counted_by": "delwar.hossain@smep.example",
+        "lines": [
+          {
+            "item_id": "IT-001",
+            "unit": "bag",
+            "system_qty": 559.0,
+            "counted_qty": 559.0
+          },
+          {
+            "item_id": "IT-002",
+            "unit": "1000 pcs",
+            "system_qty": 25.0,
+            "counted_qty": 25.0
+          },
+          {
+            "item_id": "IT-003",
+            "unit": "m3",
+            "system_qty": 97.0,
+            "counted_qty": 97.0
+          },
+          {
+            "item_id": "IT-004",
+            "unit": "m3",
+            "system_qty": 144.0,
+            "counted_qty": 144.0
+          },
+          {
+            "item_id": "IT-005",
+            "unit": "pcs",
+            "system_qty": 188.0,
+            "counted_qty": 188.0
+          },
+          {
+            "item_id": "IT-006",
+            "unit": "pcs",
+            "system_qty": 4225.0,
+            "counted_qty": 4225.0
+          },
+          {
+            "item_id": "IT-007",
+            "unit": "pcs",
+            "system_qty": 900.0,
+            "counted_qty": 900.0
+          },
+          {
+            "item_id": "IT-008",
+            "unit": "kg",
+            "system_qty": 2345.0,
+            "counted_qty": 2345.0
+          },
+          {
+            "item_id": "IT-009",
+            "unit": "m",
+            "system_qty": 58.0,
+            "counted_qty": 57.0
+          },
+          {
+            "item_id": "IT-010",
+            "unit": "pcs",
+            "system_qty": 2281.0,
+            "counted_qty": 2284.0
+          },
+          {
+            "item_id": "IT-011",
+            "unit": "m2",
+            "system_qty": 1840.0,
+            "counted_qty": 1840.0
+          },
+          {
+            "item_id": "IT-012",
+            "unit": "m3",
+            "system_qty": 0.0,
+            "counted_qty": 0.0
+          }
+        ]
+      },
+      {
+        "stock_take_id": "ST-006",
+        "date": "2019-05-25",
+        "counted_by": "delwar.hossain@smep.example",
+        "lines": [
+          {
+            "item_id": "IT-001",
+            "unit": "bag",
+            "system_qty": 403.0,
+            "counted_qty": 343.0
+          },
+          {
+            "item_id": "IT-002",
+            "unit": "1000 pcs",
+            "system_qty": 79.0,
+            "counted_qty": 79.0
+          },
+          {
+            "item_id": "IT-003",
+            "unit": "m3",
+            "system_qty": 61.0,
+            "counted_qty": 61.0
+          },
+          {
+            "item_id": "IT-004",
+            "unit": "m3",
+            "system_qty": 103.0,
+            "counted_qty": 103.0
+          },
+          {
+            "item_id": "IT-005",
+            "unit": "pcs",
+            "system_qty": 156.0,
+            "counted_qty": 156.0
+          },
+          {
+            "item_id": "IT-006",
+            "unit": "pcs",
+            "system_qty": 3082.0,
+            "counted_qty": 3082.0
+          },
+          {
+            "item_id": "IT-007",
+            "unit": "pcs",
+            "system_qty": 370.0,
+            "counted_qty": 370.0
+          },
+          {
+            "item_id": "IT-008",
+            "unit": "kg",
+            "system_qty": 2090.0,
+            "counted_qty": 2090.0
+          },
+          {
+            "item_id": "IT-009",
+            "unit": "m",
+            "system_qty": 60.0,
+            "counted_qty": 60.0
+          },
+          {
+            "item_id": "IT-010",
+            "unit": "pcs",
+            "system_qty": 2139.0,
+            "counted_qty": 2139.0
+          },
+          {
+            "item_id": "IT-011",
+            "unit": "m2",
+            "system_qty": 640.0,
+            "counted_qty": 640.0
+          },
+          {
+            "item_id": "IT-012",
+            "unit": "m3",
+            "system_qty": 55.0,
+            "counted_qty": 55.0
+          }
+        ]
+      },
+      {
+        "stock_take_id": "ST-007",
+        "date": "2019-06-08",
+        "counted_by": "delwar.hossain@smep.example",
+        "lines": [
+          {
+            "item_id": "IT-001",
+            "unit": "bag",
+            "system_qty": 1188.0,
+            "counted_qty": 1188.0
+          },
+          {
+            "item_id": "IT-002",
+            "unit": "1000 pcs",
+            "system_qty": 75.0,
+            "counted_qty": 75.0
+          },
+          {
+            "item_id": "IT-003",
+            "unit": "m3",
+            "system_qty": 144.0,
+            "counted_qty": 145.0
+          },
+          {
+            "item_id": "IT-004",
+            "unit": "m3",
+            "system_qty": 103.0,
+            "counted_qty": 103.0
+          },
+          {
+            "item_id": "IT-005",
+            "unit": "pcs",
+            "system_qty": 156.0,
+            "counted_qty": 156.0
+          },
+          {
+            "item_id": "IT-006",
+            "unit": "pcs",
+            "system_qty": 1962.0,
+            "counted_qty": 1962.0
+          },
+          {
+            "item_id": "IT-007",
+            "unit": "pcs",
+            "system_qty": 370.0,
+            "counted_qty": 370.0
+          },
+          {
+            "item_id": "IT-008",
+            "unit": "kg",
+            "system_qty": 2090.0,
+            "counted_qty": 2090.0
+          },
+          {
+            "item_id": "IT-009",
+            "unit": "m",
+            "system_qty": 60.0,
+            "counted_qty": 60.0
+          },
+          {
+            "item_id": "IT-010",
+            "unit": "pcs",
+            "system_qty": 1834.0,
+            "counted_qty": 1834.0
+          },
+          {
+            "item_id": "IT-011",
+            "unit": "m2",
+            "system_qty": 640.0,
+            "counted_qty": 640.0
+          },
+          {
+            "item_id": "IT-012",
+            "unit": "m3",
+            "system_qty": 145.0,
+            "counted_qty": 144.0
+          }
+        ]
+      },
+      {
+        "stock_take_id": "ST-008",
+        "date": "2019-06-22",
+        "counted_by": "delwar.hossain@smep.example",
+        "lines": [
+          {
+            "item_id": "IT-001",
+            "unit": "bag",
+            "system_qty": 901.0,
+            "counted_qty": 889.0
+          },
+          {
+            "item_id": "IT-002",
+            "unit": "1000 pcs",
+            "system_qty": 6.0,
+            "counted_qty": 6.0
+          },
+          {
+            "item_id": "IT-003",
+            "unit": "m3",
+            "system_qty": 49.0,
+            "counted_qty": 49.0
+          },
+          {
+            "item_id": "IT-004",
+            "unit": "m3",
+            "system_qty": 164.0,
+            "counted_qty": 164.0
+          },
+          {
+            "item_id": "IT-005",
+            "unit": "pcs",
+            "system_qty": 76.0,
+            "counted_qty": 76.0
+          },
+          {
+            "item_id": "IT-006",
+            "unit": "pcs",
+            "system_qty": 1637.0,
+            "counted_qty": 1637.0
+          },
+          {
+            "item_id": "IT-007",
+            "unit": "pcs",
+            "system_qty": 840.0,
+            "counted_qty": 840.0
+          },
+          {
+            "item_id": "IT-008",
+            "unit": "kg",
+            "system_qty": 4500.0,
+            "counted_qty": 4417.0
+          },
+          {
+            "item_id": "IT-009",
+            "unit": "m",
+            "system_qty": 60.0,
+            "counted_qty": 60.0
+          },
+          {
+            "item_id": "IT-010",
+            "unit": "pcs",
+            "system_qty": 1834.0,
+            "counted_qty": 1834.0
+          },
+          {
+            "item_id": "IT-011",
+            "unit": "m2",
+            "system_qty": 1760.0,
+            "counted_qty": 1760.0
+          },
+          {
+            "item_id": "IT-012",
+            "unit": "m3",
+            "system_qty": 39.0,
+            "counted_qty": 39.0
+          }
+        ]
+      },
+      {
+        "stock_take_id": "ST-009",
+        "date": "2019-07-06",
+        "counted_by": "delwar.hossain@smep.example",
+        "lines": [
+          {
+            "item_id": "IT-001",
+            "unit": "bag",
+            "system_qty": 889.0,
+            "counted_qty": 889.0
+          },
+          {
+            "item_id": "IT-002",
+            "unit": "1000 pcs",
+            "system_qty": 74.0,
+            "counted_qty": 74.0
+          },
+          {
+            "item_id": "IT-003",
+            "unit": "m3",
+            "system_qty": 179.0,
+            "counted_qty": 179.0
+          },
+          {
+            "item_id": "IT-004",
+            "unit": "m3",
+            "system_qty": 147.0,
+            "counted_qty": 147.0
+          },
+          {
+            "item_id": "IT-005",
+            "unit": "pcs",
+            "system_qty": 60.0,
+            "counted_qty": 60.0
+          },
+          {
+            "item_id": "IT-006",
+            "unit": "pcs",
+            "system_qty": 4549.0,
+            "counted_qty": 4505.0
+          },
+          {
+            "item_id": "IT-007",
+            "unit": "pcs",
+            "system_qty": 840.0,
+            "counted_qty": 840.0
+          },
+          {
+            "item_id": "IT-008",
+            "unit": "kg",
+            "system_qty": 3989.0,
+            "counted_qty": 3989.0
+          },
+          {
+            "item_id": "IT-009",
+            "unit": "m",
+            "system_qty": 45.0,
+            "counted_qty": 45.0
+          },
+          {
+            "item_id": "IT-010",
+            "unit": "pcs",
+            "system_qty": 1731.0,
+            "counted_qty": 1731.0
+          },
+          {
+            "item_id": "IT-011",
+            "unit": "m2",
+            "system_qty": 1760.0,
+            "counted_qty": 1760.0
+          },
+          {
+            "item_id": "IT-012",
+            "unit": "m3",
+            "system_qty": 104.0,
+            "counted_qty": 104.0
+          }
+        ]
+      },
+      {
+        "stock_take_id": "ST-010",
+        "date": "2019-07-20",
+        "counted_by": "delwar.hossain@smep.example",
+        "lines": [
+          {
+            "item_id": "IT-001",
+            "unit": "bag",
+            "system_qty": 615.0,
+            "counted_qty": 615.0
+          },
+          {
+            "item_id": "IT-002",
+            "unit": "1000 pcs",
+            "system_qty": 74.0,
+            "counted_qty": 74.0
+          },
+          {
+            "item_id": "IT-003",
+            "unit": "m3",
+            "system_qty": 163.0,
+            "counted_qty": 163.0
+          },
+          {
+            "item_id": "IT-004",
+            "unit": "m3",
+            "system_qty": 176.0,
+            "counted_qty": 176.0
+          },
+          {
+            "item_id": "IT-005",
+            "unit": "pcs",
+            "system_qty": 130.0,
+            "counted_qty": 130.0
+          },
+          {
+            "item_id": "IT-006",
+            "unit": "pcs",
+            "system_qty": 3032.0,
+            "counted_qty": 2976.0
+          },
+          {
+            "item_id": "IT-007",
+            "unit": "pcs",
+            "system_qty": 415.0,
+            "counted_qty": 408.0
+          },
+          {
+            "item_id": "IT-008",
+            "unit": "kg",
+            "system_qty": 3199.0,
+            "counted_qty": 3199.0
+          },
+          {
+            "item_id": "IT-009",
+            "unit": "m",
+            "system_qty": 5.0,
+            "counted_qty": 5.0
+          },
+          {
+            "item_id": "IT-010",
+            "unit": "pcs",
+            "system_qty": 1471.0,
+            "counted_qty": 1471.0
+          },
+          {
+            "item_id": "IT-011",
+            "unit": "m2",
+            "system_qty": 833.0,
+            "counted_qty": 833.0
+          },
+          {
+            "item_id": "IT-012",
+            "unit": "m3",
+            "system_qty": 110.0,
+            "counted_qty": 110.0
+          }
+        ]
+      }
+    ]
+  }
+}

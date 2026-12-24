@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "exported_on": "2019-07-31",
+    "source": "SMEP materials tracker (fictional data)"
+  },
+  "records": [
+    {
+      "item_id": "IT-001",
+      "name": "Cement (50 kg bag)",
+      "unit": "bag",
+      "unit_price_bdt": 520,
+      "category": "material"
+    },
+    {
+      "item_id": "IT-002",
+      "name": "Bricks, first class",
+      "unit": "1000 pcs",
+      "unit_price_bdt": 9500,
+      "category": "material"
+    },
+    {
+      "item_id": "IT-003",
+      "name": "Sand, coarse",
+      "unit": "m3",
+      "unit_price_bdt": 1400,
+      "category": "material"
+    },
+    {
+      "item_id": "IT-004",
+      "name": "Stone chips",
+      "unit": "m3",
+      "unit_price_bdt": 4200,
+      "category": "material"
+    },
+    {
+      "item_id": "IT-005",
+      "name": "Gabion box (2 x 1 x 1 m)",
+      "unit": "pcs",
+      "unit_price_bdt": 3800,
+      "category": "material"
+    },
+    {
+      "item_id": "IT-006",
+      "name": "Geo-bag (250 kg)",
+      "unit": "pcs",
+      "unit_price_bdt": 95,
+      "category": "material"
+    },
+    {
+      "item_id": "IT-007",
+      "name": "Bamboo pole (6 m)",
+      "unit": "pcs",
+      "unit_price_bdt": 220,
+      "category": "material"
+    },
+    {
+      "item_id": "IT-008",
+      "name": "Reinforcement steel",
+      "unit": "kg",
+      "unit_price_bdt": 78,
+      "category": "material"
+    },
+    {
+      "item_id": "IT-009",
+      "name": "RCC culvert pipe (900 mm)",
+      "unit": "m",
+      "unit_price_bdt": 6800,
+      "category": "material"
+    },
+    {
+      "item_id": "IT-010",
+      "name": "Sandbag",
+      "unit": "pcs",
+      "unit_price_bdt": 35,
+      "category": "material"
+    },
+    {
+      "item_id": "IT-011",
+      "name": "Geotextile fabric",
+      "unit": "m2",
+      "unit_price_bdt": 140,
+      "category": "material"
+    },
+    {
+      "item_id": "IT-012",
+      "name": "Brick chips",
+      "unit": "m3",
+      "unit_price_bdt": 2600,
+      "category": "material"
+    },
+    {
+      "item_id": "LAB-001",
+      "name": "Labour, unskilled",
+      "unit": "man-day",
+      "unit_price_bdt": 600,
+      "category": "labour"
+    },
+    {
+      "item_id": "LAB-002",
+      "name": "Labour, skilled (mason)",
+      "unit": "man-day",
+      "unit_price_bdt": 900,
+      "category": "labour"
+    },
+    {
+      "item_id": "MCH-EXC",
+      "name": "Excavator",
+      "unit": "machine-day",
+      "unit_price_bdt": 18000,
+      "category": "machinery"
+    },
+    {
+      "item_id": "MCH-ROL",
+      "name": "Roller",
+      "unit": "machine-day",
+      "unit_price_bdt": 12000,
+      "category": "machinery"
+    },
+    {
+      "item_id": "MCH-DOZ",
+      "name": "Bulldozer",
+      "unit": "machine-day",
+      "unit_price_bdt": 22000,
+      "category": "machinery"
+    },
+    {
+      "item_id": "MCH-GRD",
+      "name": "Grader",
+      "unit": "machine-day",
+      "unit_price_bdt": 20000,
+      "category": "machinery"
+    },
+    {
+      "item_id": "MCH-TRT",
+      "name": "Tractor trailer",
+      "unit": "machine-day",
+      "unit_price_bdt": 6000,
+      "category": "machinery"
+    },
+    {
+      "item_id": "IT-013",
+      "name": "Cement 50kg bag",
+      "unit": "bag",
+      "unit_price_bdt": 520,
+      "category": "material"
+    }
+  ]
+}
