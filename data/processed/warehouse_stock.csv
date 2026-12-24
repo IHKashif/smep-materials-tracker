@@ -1,0 +1,13 @@
+item_id,unit,min_level,opening_balance,system_balance,warehouse,opening_date
+IT-001,bag,400,1200.0,615.0,Maduchara Engineering Hub,2019-03-03
+IT-002,1000 pcs,25,75.0,9.0,Maduchara Engineering Hub,2019-03-03
+IT-003,m3,60,180.0,93.0,Maduchara Engineering Hub,2019-03-03
+IT-004,m3,60,180.0,182.0,Maduchara Engineering Hub,2019-03-03
+IT-005,pcs,60,180.0,133.0,Maduchara Engineering Hub,2019-03-03
+IT-006,pcs,1500,4500.0,2481.0,Maduchara Engineering Hub,2019-03-03
+IT-007,pcs,300,900.0,422.0,Maduchara Engineering Hub,2019-03-03
+IT-008,kg,1500,4500.0,3199.0,Maduchara Engineering Hub,2019-03-03
+IT-009,m,20,60.0,60.0,Maduchara Engineering Hub,2019-03-03
+IT-010,pcs,1000,3000.0,1337.0,Maduchara Engineering Hub,2019-03-03
+IT-011,m2,600,1800.0,854.0,Maduchara Engineering Hub,2019-03-03
+IT-012,m3,60,180.0,110.0,Maduchara Engineering Hub,2019-03-03

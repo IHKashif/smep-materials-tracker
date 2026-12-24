@@ -1,0 +1,726 @@
+request_id,status,date,by,note
+REQ-00001,submitted,2019-03-03,arif.hossain@smep.example,
+REQ-00001,notified,2019-03-03,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00001,approved,2019-03-04,mahmudur.rahman@smep.example,
+REQ-00001,dispatched,2019-03-05,delwar.hossain@smep.example,Partial dispatch
+REQ-00001,follow_up_created,2019-03-05,system,REQ-00002
+REQ-00001,received,2019-03-06,arif.hossain@smep.example,
+REQ-00002,submitted,2019-03-05,arif.hossain@smep.example,
+REQ-00002,approved,2019-03-05,system,Automatic follow-up for the balance of REQ-00001
+REQ-00002,dispatched,2019-03-12,popy.sarkar@smep.example,Full dispatch
+REQ-00002,received,2019-03-13,arif.hossain@smep.example,
+REQ-00003,submitted,2019-03-05,delwar.hossain@smep.example,
+REQ-00003,notified,2019-03-05,system,Phone notification sent to monir.hossain@smep.example
+REQ-00003,approved,2019-03-09,monir.hossain@smep.example,
+REQ-00003,dispatched,2019-03-10,monir.hossain@smep.example,Full dispatch
+REQ-00003,received,2019-03-11,delwar.hossain@smep.example,
+REQ-00004,submitted,2019-03-09,rumana.parvin@smep.example,
+REQ-00004,notified,2019-03-09,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00004,approved,2019-03-10,sabrina.chowdhury@smep.example,
+REQ-00004,dispatched,2019-03-11,popy.sarkar@smep.example,Partial dispatch
+REQ-00004,follow_up_created,2019-03-11,system,REQ-00005
+REQ-00004,received,2019-03-12,rumana.parvin@smep.example,
+REQ-00005,submitted,2019-03-11,rumana.parvin@smep.example,
+REQ-00005,approved,2019-03-11,system,Automatic follow-up for the balance of REQ-00004
+REQ-00005,dispatched,2019-03-17,delwar.hossain@smep.example,Full dispatch
+REQ-00005,received,2019-03-18,rumana.parvin@smep.example,
+REQ-00006,submitted,2019-03-11,delwar.hossain@smep.example,
+REQ-00006,notified,2019-03-11,system,Phone notification sent to monir.hossain@smep.example
+REQ-00006,approved,2019-03-12,monir.hossain@smep.example,
+REQ-00006,dispatched,2019-03-13,monir.hossain@smep.example,Full dispatch
+REQ-00006,received,2019-03-16,delwar.hossain@smep.example,
+REQ-00007,submitted,2019-03-13,taslima.khatun@smep.example,
+REQ-00007,notified,2019-03-13,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00007,approved,2019-03-14,mahmudur.rahman@smep.example,
+REQ-00007,dispatched,2019-03-16,popy.sarkar@smep.example,Full dispatch
+REQ-00007,received,2019-03-18,taslima.khatun@smep.example,
+REQ-00008,submitted,2019-03-16,imran.kabir@smep.example,
+REQ-00008,notified,2019-03-16,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00008,approved,2019-03-17,kamrul.hasan@smep.example,
+REQ-00008,dispatched,2019-03-18,popy.sarkar@smep.example,Full dispatch
+REQ-00008,received,2019-03-20,imran.kabir@smep.example,
+REQ-00009,submitted,2019-03-18,delwar.hossain@smep.example,
+REQ-00009,notified,2019-03-18,system,Phone notification sent to monir.hossain@smep.example
+REQ-00009,approved,2019-03-21,monir.hossain@smep.example,
+REQ-00009,dispatched,2019-03-23,monir.hossain@smep.example,Full dispatch
+REQ-00009,received,2019-03-25,delwar.hossain@smep.example,
+REQ-00010,submitted,2019-03-25,arif.hossain@smep.example,
+REQ-00010,notified,2019-03-25,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00010,approved,2019-03-26,mahmudur.rahman@smep.example,
+REQ-00010,dispatched,2019-03-27,popy.sarkar@smep.example,Full dispatch
+REQ-00010,received,2019-03-28,arif.hossain@smep.example,
+REQ-00011,submitted,2019-03-25,sohel.rana@smep.example,
+REQ-00011,notified,2019-03-25,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00011,approved,2019-03-28,sabrina.chowdhury@smep.example,
+REQ-00011,dispatched,2019-03-30,popy.sarkar@smep.example,Full dispatch
+REQ-00011,received,2019-03-31,sohel.rana@smep.example,
+REQ-00012,submitted,2019-03-26,shapla.das@smep.example,
+REQ-00012,notified,2019-03-26,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00012,approved,2019-03-28,kamrul.hasan@smep.example,
+REQ-00012,dispatched,2019-03-30,popy.sarkar@smep.example,Full dispatch
+REQ-00012,received,2019-03-31,shapla.das@smep.example,
+REQ-00013,submitted,2019-03-27,delwar.hossain@smep.example,
+REQ-00013,notified,2019-03-27,system,Phone notification sent to monir.hossain@smep.example
+REQ-00013,approved,2019-03-31,monir.hossain@smep.example,
+REQ-00013,dispatched,2019-04-01,monir.hossain@smep.example,Full dispatch
+REQ-00013,received,2019-04-02,delwar.hossain@smep.example,
+REQ-00014,submitted,2019-03-30,delwar.hossain@smep.example,
+REQ-00014,notified,2019-03-30,system,Phone notification sent to monir.hossain@smep.example
+REQ-00014,approved,2019-04-02,monir.hossain@smep.example,
+REQ-00014,dispatched,2019-04-03,monir.hossain@smep.example,Full dispatch
+REQ-00014,received,2019-04-06,delwar.hossain@smep.example,
+REQ-00015,submitted,2019-04-02,mitu.akter@smep.example,
+REQ-00015,notified,2019-04-02,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00015,approved,2019-04-06,mahmudur.rahman@smep.example,
+REQ-00015,dispatched,2019-04-07,popy.sarkar@smep.example,Partial dispatch
+REQ-00015,follow_up_created,2019-04-07,system,REQ-00021
+REQ-00015,received,2019-04-08,mitu.akter@smep.example,
+REQ-00016,submitted,2019-04-03,imran.kabir@smep.example,
+REQ-00016,notified,2019-04-03,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00016,approved,2019-04-10,kamrul.hasan@smep.example,
+REQ-00016,dispatched,2019-04-11,delwar.hossain@smep.example,Full dispatch
+REQ-00016,received,2019-04-12,imran.kabir@smep.example,
+REQ-00017,submitted,2019-04-04,rumana.parvin@smep.example,
+REQ-00017,notified,2019-04-04,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00017,approved,2019-04-06,sabrina.chowdhury@smep.example,
+REQ-00017,dispatched,2019-04-07,delwar.hossain@smep.example,Full dispatch
+REQ-00017,received,2019-04-08,rumana.parvin@smep.example,
+REQ-00018,submitted,2019-04-04,zahid.hasan@smep.example,
+REQ-00018,notified,2019-04-04,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00018,rejected,2019-04-06,nusrat.jahan@smep.example,Quantity too high for the stage of work
+REQ-00019,submitted,2019-04-06,arif.hossain@smep.example,
+REQ-00019,notified,2019-04-06,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00019,approved,2019-04-07,mahmudur.rahman@smep.example,
+REQ-00019,dispatched,2019-04-20,delwar.hossain@smep.example,Full dispatch
+REQ-00019,received,2019-04-21,arif.hossain@smep.example,
+REQ-00020,submitted,2019-04-06,zahid.hasan@smep.example,
+REQ-00020,notified,2019-04-06,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00020,approved,2019-04-07,nusrat.jahan@smep.example,
+REQ-00020,dispatched,2019-04-08,popy.sarkar@smep.example,Full dispatch
+REQ-00020,received,2019-04-09,zahid.hasan@smep.example,
+REQ-00021,submitted,2019-04-07,mitu.akter@smep.example,
+REQ-00021,approved,2019-04-07,system,Automatic follow-up for the balance of REQ-00015
+REQ-00021,dispatched,2019-04-20,popy.sarkar@smep.example,Full dispatch
+REQ-00021,received,2019-04-21,mitu.akter@smep.example,
+REQ-00022,submitted,2019-04-07,delwar.hossain@smep.example,
+REQ-00022,notified,2019-04-07,system,Phone notification sent to monir.hossain@smep.example
+REQ-00022,approved,2019-04-15,monir.hossain@smep.example,
+REQ-00022,dispatched,2019-04-16,monir.hossain@smep.example,Full dispatch
+REQ-00022,received,2019-04-18,delwar.hossain@smep.example,
+REQ-00023,submitted,2019-04-10,taslima.khatun@smep.example,
+REQ-00023,notified,2019-04-10,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00023,approved,2019-04-16,mahmudur.rahman@smep.example,
+REQ-00023,dispatched,2019-04-17,popy.sarkar@smep.example,Full dispatch
+REQ-00023,received,2019-04-18,taslima.khatun@smep.example,
+REQ-00024,submitted,2019-04-10,taslima.khatun@smep.example,
+REQ-00024,notified,2019-04-10,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00024,rejected,2019-04-11,sabrina.chowdhury@smep.example,"Wrong item, resubmit"
+REQ-00025,submitted,2019-04-11,taslima.khatun@smep.example,
+REQ-00025,notified,2019-04-11,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00025,approved,2019-04-14,sabrina.chowdhury@smep.example,
+REQ-00025,dispatched,2019-04-15,delwar.hossain@smep.example,Partial dispatch
+REQ-00025,follow_up_created,2019-04-15,system,REQ-00028
+REQ-00025,received,2019-04-16,taslima.khatun@smep.example,
+REQ-00026,submitted,2019-04-13,shapla.das@smep.example,
+REQ-00026,notified,2019-04-13,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00026,approved,2019-04-15,kamrul.hasan@smep.example,
+REQ-00026,dispatched,2019-04-16,popy.sarkar@smep.example,Full dispatch
+REQ-00026,received,2019-04-18,shapla.das@smep.example,
+REQ-00027,submitted,2019-04-14,sohel.rana@smep.example,
+REQ-00027,notified,2019-04-14,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00027,approved,2019-04-15,sabrina.chowdhury@smep.example,
+REQ-00027,dispatched,2019-04-20,delwar.hossain@smep.example,Full dispatch
+REQ-00027,received,2019-04-21,sohel.rana@smep.example,
+REQ-00028,submitted,2019-04-15,taslima.khatun@smep.example,
+REQ-00028,approved,2019-04-15,system,Automatic follow-up for the balance of REQ-00025
+REQ-00028,dispatched,2019-04-20,delwar.hossain@smep.example,Partial dispatch
+REQ-00028,follow_up_created,2019-04-20,system,REQ-00037
+REQ-00028,received,2019-04-22,taslima.khatun@smep.example,
+REQ-00029,submitted,2019-04-15,shapla.das@smep.example,
+REQ-00029,notified,2019-04-15,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00029,approved,2019-04-18,kamrul.hasan@smep.example,
+REQ-00029,dispatched,2019-04-20,delwar.hossain@smep.example,Full dispatch
+REQ-00029,received,2019-04-21,shapla.das@smep.example,
+REQ-00030,submitted,2019-04-15,habibur.rahman@smep.example,
+REQ-00030,notified,2019-04-15,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00030,rejected,2019-04-16,mahmudur.rahman@smep.example,Quantity too high for the stage of work
+REQ-00031,submitted,2019-04-15,delwar.hossain@smep.example,
+REQ-00031,notified,2019-04-15,system,Phone notification sent to monir.hossain@smep.example
+REQ-00031,approved,2019-04-16,monir.hossain@smep.example,
+REQ-00031,dispatched,2019-04-17,rehana.akter@smep.example,Full dispatch
+REQ-00031,received,2019-04-18,delwar.hossain@smep.example,
+REQ-00032,submitted,2019-04-16,rumana.parvin@smep.example,
+REQ-00032,notified,2019-04-16,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00032,approved,2019-04-18,sabrina.chowdhury@smep.example,
+REQ-00032,dispatched,2019-04-20,popy.sarkar@smep.example,Full dispatch
+REQ-00032,received,2019-04-21,rumana.parvin@smep.example,
+REQ-00033,submitted,2019-04-16,habibur.rahman@smep.example,
+REQ-00033,notified,2019-04-16,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00033,approved,2019-04-17,mahmudur.rahman@smep.example,
+REQ-00033,dispatched,2019-04-18,delwar.hossain@smep.example,Full dispatch
+REQ-00033,received,2019-04-21,habibur.rahman@smep.example,
+REQ-00034,submitted,2019-04-17,rumana.parvin@smep.example,
+REQ-00034,notified,2019-04-17,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00034,approved,2019-04-18,kamrul.hasan@smep.example,
+REQ-00034,dispatched,2019-04-20,popy.sarkar@smep.example,Full dispatch
+REQ-00034,received,2019-04-21,rumana.parvin@smep.example,
+REQ-00035,submitted,2019-04-18,shapla.das@smep.example,
+REQ-00035,notified,2019-04-18,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00035,approved,2019-04-20,kamrul.hasan@smep.example,
+REQ-00035,dispatched,2019-04-21,popy.sarkar@smep.example,Full dispatch
+REQ-00035,received,2019-04-22,shapla.das@smep.example,
+REQ-00036,submitted,2019-04-18,delwar.hossain@smep.example,
+REQ-00036,notified,2019-04-18,system,Phone notification sent to monir.hossain@smep.example
+REQ-00036,approved,2019-04-22,monir.hossain@smep.example,
+REQ-00036,dispatched,2019-04-23,monir.hossain@smep.example,Full dispatch
+REQ-00036,received,2019-04-24,delwar.hossain@smep.example,
+REQ-00037,submitted,2019-04-20,taslima.khatun@smep.example,
+REQ-00037,approved,2019-04-20,system,Automatic follow-up for the balance of REQ-00028
+REQ-00037,dispatched,2019-04-30,delwar.hossain@smep.example,Full dispatch
+REQ-00037,received,2019-05-01,taslima.khatun@smep.example,
+REQ-00038,submitted,2019-04-20,delwar.hossain@smep.example,
+REQ-00038,notified,2019-04-20,system,Phone notification sent to monir.hossain@smep.example
+REQ-00038,approved,2019-04-24,monir.hossain@smep.example,
+REQ-00038,dispatched,2019-04-25,monir.hossain@smep.example,Full dispatch
+REQ-00038,received,2019-04-29,delwar.hossain@smep.example,
+REQ-00039,submitted,2019-04-21,arif.hossain@smep.example,
+REQ-00039,notified,2019-04-21,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00039,approved,2019-04-22,mahmudur.rahman@smep.example,
+REQ-00039,dispatched,2019-04-23,delwar.hossain@smep.example,Full dispatch
+REQ-00039,received,2019-04-25,arif.hossain@smep.example,
+REQ-00040,submitted,2019-04-21,delwar.hossain@smep.example,
+REQ-00040,notified,2019-04-21,system,Phone notification sent to monir.hossain@smep.example
+REQ-00040,approved,2019-04-23,monir.hossain@smep.example,
+REQ-00040,dispatched,2019-04-24,rehana.akter@smep.example,Full dispatch
+REQ-00040,received,2019-04-27,delwar.hossain@smep.example,
+REQ-00041,submitted,2019-04-23,shapla.das@smep.example,
+REQ-00041,notified,2019-04-23,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00041,approved,2019-04-24,kamrul.hasan@smep.example,
+REQ-00041,dispatched,2019-04-25,delwar.hossain@smep.example,Full dispatch
+REQ-00041,received,2019-04-27,shapla.das@smep.example,
+REQ-00042,submitted,2019-04-24,rumana.parvin@smep.example,
+REQ-00042,notified,2019-04-24,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00042,approved,2019-04-25,sabrina.chowdhury@smep.example,
+REQ-00042,dispatched,2019-04-27,delwar.hossain@smep.example,Full dispatch
+REQ-00042,received,2019-04-28,rumana.parvin@smep.example,
+REQ-00043,submitted,2019-04-24,mitu.akter@smep.example,
+REQ-00043,notified,2019-04-24,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00043,approved,2019-04-25,mahmudur.rahman@smep.example,
+REQ-00043,dispatched,2019-04-27,delwar.hossain@smep.example,Partial dispatch
+REQ-00043,follow_up_created,2019-04-27,system,REQ-00046
+REQ-00043,received,2019-04-28,mitu.akter@smep.example,
+REQ-00044,submitted,2019-04-25,sohel.rana@smep.example,
+REQ-00044,notified,2019-04-25,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00044,approved,2019-04-27,sabrina.chowdhury@smep.example,
+REQ-00044,dispatched,2019-04-28,delwar.hossain@smep.example,Full dispatch
+REQ-00044,received,2019-04-29,sohel.rana@smep.example,
+REQ-00045,submitted,2019-04-25,arif.hossain@smep.example,
+REQ-00045,notified,2019-04-25,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00045,approved,2019-04-27,sabrina.chowdhury@smep.example,
+REQ-00045,dispatched,2019-04-28,delwar.hossain@smep.example,Partial dispatch
+REQ-00045,follow_up_created,2019-04-28,system,REQ-00049
+REQ-00045,received,2019-04-29,arif.hossain@smep.example,
+REQ-00046,submitted,2019-04-27,mitu.akter@smep.example,
+REQ-00046,approved,2019-04-27,system,Automatic follow-up for the balance of REQ-00043
+REQ-00046,dispatched,2019-05-04,delwar.hossain@smep.example,Full dispatch
+REQ-00046,received,2019-05-05,mitu.akter@smep.example,
+REQ-00047,submitted,2019-04-27,rumana.parvin@smep.example,
+REQ-00047,notified,2019-04-27,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00047,approved,2019-04-28,kamrul.hasan@smep.example,
+REQ-00047,dispatched,2019-04-29,popy.sarkar@smep.example,Partial dispatch
+REQ-00047,follow_up_created,2019-04-29,system,REQ-00052
+REQ-00047,received,2019-04-30,rumana.parvin@smep.example,
+REQ-00048,submitted,2019-04-27,delwar.hossain@smep.example,
+REQ-00048,notified,2019-04-27,system,Phone notification sent to monir.hossain@smep.example
+REQ-00048,approved,2019-04-29,monir.hossain@smep.example,
+REQ-00048,dispatched,2019-04-30,rehana.akter@smep.example,Full dispatch
+REQ-00048,received,2019-05-02,delwar.hossain@smep.example,
+REQ-00049,submitted,2019-04-28,arif.hossain@smep.example,
+REQ-00049,approved,2019-04-28,system,Automatic follow-up for the balance of REQ-00045
+REQ-00049,dispatched,2019-05-02,popy.sarkar@smep.example,Partial dispatch
+REQ-00049,follow_up_created,2019-05-02,system,REQ-00056
+REQ-00049,received,2019-05-05,arif.hossain@smep.example,
+REQ-00050,submitted,2019-04-28,zahid.hasan@smep.example,
+REQ-00050,notified,2019-04-28,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00050,approved,2019-04-29,nusrat.jahan@smep.example,
+REQ-00050,dispatched,2019-04-30,delwar.hossain@smep.example,Full dispatch
+REQ-00050,received,2019-05-01,zahid.hasan@smep.example,
+REQ-00051,submitted,2019-04-28,delwar.hossain@smep.example,
+REQ-00051,notified,2019-04-28,system,Phone notification sent to monir.hossain@smep.example
+REQ-00051,rejected,2019-04-29,monir.hossain@smep.example,Use stock already on site
+REQ-00052,submitted,2019-04-29,rumana.parvin@smep.example,
+REQ-00052,approved,2019-04-29,system,Automatic follow-up for the balance of REQ-00047
+REQ-00052,dispatched,2019-05-02,delwar.hossain@smep.example,Full dispatch
+REQ-00052,received,2019-05-05,rumana.parvin@smep.example,
+REQ-00053,submitted,2019-04-29,zahid.hasan@smep.example,
+REQ-00053,notified,2019-04-29,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00053,approved,2019-05-02,nusrat.jahan@smep.example,
+REQ-00053,dispatched,2019-05-04,delwar.hossain@smep.example,Full dispatch
+REQ-00053,received,2019-05-05,zahid.hasan@smep.example,
+REQ-00054,submitted,2019-04-29,delwar.hossain@smep.example,
+REQ-00054,notified,2019-04-29,system,Phone notification sent to monir.hossain@smep.example
+REQ-00054,approved,2019-04-30,monir.hossain@smep.example,
+REQ-00054,dispatched,2019-05-01,monir.hossain@smep.example,Full dispatch
+REQ-00054,received,2019-05-04,delwar.hossain@smep.example,
+REQ-00055,submitted,2019-04-30,delwar.hossain@smep.example,
+REQ-00055,notified,2019-04-30,system,Phone notification sent to monir.hossain@smep.example
+REQ-00055,approved,2019-05-01,monir.hossain@smep.example,
+REQ-00055,dispatched,2019-05-02,rehana.akter@smep.example,Full dispatch
+REQ-00055,received,2019-05-04,delwar.hossain@smep.example,
+REQ-00056,submitted,2019-05-02,arif.hossain@smep.example,
+REQ-00056,approved,2019-05-02,system,Automatic follow-up for the balance of REQ-00049
+REQ-00056,dispatched,2019-05-04,popy.sarkar@smep.example,Full dispatch
+REQ-00056,received,2019-05-05,arif.hossain@smep.example,
+REQ-00057,submitted,2019-05-04,delwar.hossain@smep.example,
+REQ-00057,notified,2019-05-04,system,Phone notification sent to monir.hossain@smep.example
+REQ-00057,approved,2019-05-07,monir.hossain@smep.example,
+REQ-00057,dispatched,2019-05-08,rehana.akter@smep.example,Full dispatch
+REQ-00057,received,2019-05-09,delwar.hossain@smep.example,
+REQ-00058,submitted,2019-05-05,rumana.parvin@smep.example,
+REQ-00058,notified,2019-05-05,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00058,approved,2019-05-13,sabrina.chowdhury@smep.example,
+REQ-00058,dispatched,2019-05-14,delwar.hossain@smep.example,Full dispatch
+REQ-00058,received,2019-05-15,rumana.parvin@smep.example,
+REQ-00059,submitted,2019-05-05,rumana.parvin@smep.example,
+REQ-00059,notified,2019-05-05,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00059,approved,2019-05-09,kamrul.hasan@smep.example,
+REQ-00059,dispatched,2019-05-11,popy.sarkar@smep.example,Full dispatch
+REQ-00059,received,2019-05-12,rumana.parvin@smep.example,
+REQ-00060,submitted,2019-05-06,sohel.rana@smep.example,
+REQ-00060,notified,2019-05-06,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00060,approved,2019-05-07,sabrina.chowdhury@smep.example,
+REQ-00060,dispatched,2019-05-08,popy.sarkar@smep.example,Full dispatch
+REQ-00060,received,2019-05-09,sohel.rana@smep.example,
+REQ-00061,submitted,2019-05-06,habibur.rahman@smep.example,
+REQ-00061,notified,2019-05-06,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00061,rejected,2019-05-09,mahmudur.rahman@smep.example,Use stock already on site
+REQ-00062,submitted,2019-05-06,taslima.khatun@smep.example,
+REQ-00062,notified,2019-05-06,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00062,approved,2019-05-08,sabrina.chowdhury@smep.example,
+REQ-00062,dispatched,2019-05-09,popy.sarkar@smep.example,Partial dispatch
+REQ-00062,follow_up_created,2019-05-09,system,REQ-00064
+REQ-00062,received,2019-05-12,taslima.khatun@smep.example,
+REQ-00063,submitted,2019-05-08,imran.kabir@smep.example,
+REQ-00063,notified,2019-05-08,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00063,approved,2019-05-12,nusrat.jahan@smep.example,
+REQ-00063,dispatched,2019-05-13,delwar.hossain@smep.example,Full dispatch
+REQ-00063,received,2019-05-14,imran.kabir@smep.example,
+REQ-00064,submitted,2019-05-09,taslima.khatun@smep.example,
+REQ-00064,approved,2019-05-09,system,Automatic follow-up for the balance of REQ-00062
+REQ-00064,dispatched,2019-05-15,delwar.hossain@smep.example,Full dispatch
+REQ-00064,received,2019-05-16,taslima.khatun@smep.example,
+REQ-00065,submitted,2019-05-09,sohel.rana@smep.example,
+REQ-00065,notified,2019-05-09,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00065,approved,2019-05-12,sabrina.chowdhury@smep.example,
+REQ-00065,dispatched,2019-05-13,delwar.hossain@smep.example,Full dispatch
+REQ-00065,received,2019-05-15,sohel.rana@smep.example,
+REQ-00066,submitted,2019-05-09,habibur.rahman@smep.example,
+REQ-00066,notified,2019-05-09,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00066,approved,2019-05-11,mahmudur.rahman@smep.example,
+REQ-00066,dispatched,2019-05-12,delwar.hossain@smep.example,Full dispatch
+REQ-00066,received,2019-05-13,habibur.rahman@smep.example,
+REQ-00067,submitted,2019-05-09,rumana.parvin@smep.example,
+REQ-00067,notified,2019-05-09,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00067,approved,2019-05-11,kamrul.hasan@smep.example,
+REQ-00067,dispatched,2019-05-12,popy.sarkar@smep.example,Full dispatch
+REQ-00067,received,2019-05-13,rumana.parvin@smep.example,
+REQ-00068,submitted,2019-05-09,delwar.hossain@smep.example,
+REQ-00068,notified,2019-05-09,system,Phone notification sent to monir.hossain@smep.example
+REQ-00068,approved,2019-05-11,monir.hossain@smep.example,
+REQ-00068,dispatched,2019-05-12,rehana.akter@smep.example,Full dispatch
+REQ-00068,received,2019-05-14,delwar.hossain@smep.example,
+REQ-00069,submitted,2019-05-11,sohel.rana@smep.example,
+REQ-00069,notified,2019-05-11,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00069,approved,2019-05-19,kamrul.hasan@smep.example,
+REQ-00069,dispatched,2019-05-20,popy.sarkar@smep.example,Full dispatch
+REQ-00069,received,2019-05-21,sohel.rana@smep.example,
+REQ-00070,submitted,2019-05-12,mitu.akter@smep.example,
+REQ-00070,notified,2019-05-12,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00070,approved,2019-05-13,mahmudur.rahman@smep.example,
+REQ-00070,dispatched,2019-05-14,popy.sarkar@smep.example,Full dispatch
+REQ-00070,received,2019-05-15,mitu.akter@smep.example,
+REQ-00071,submitted,2019-05-12,lima.begum@smep.example,
+REQ-00071,notified,2019-05-12,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00071,approved,2019-05-13,mahmudur.rahman@smep.example,
+REQ-00071,dispatched,2019-05-14,delwar.hossain@smep.example,Partial dispatch
+REQ-00071,follow_up_created,2019-05-14,system,REQ-00074
+REQ-00071,received,2019-05-15,lima.begum@smep.example,
+REQ-00072,submitted,2019-05-13,sohel.rana@smep.example,
+REQ-00072,notified,2019-05-13,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00072,approved,2019-05-14,sabrina.chowdhury@smep.example,
+REQ-00072,dispatched,2019-05-15,popy.sarkar@smep.example,Full dispatch
+REQ-00072,received,2019-05-18,sohel.rana@smep.example,
+REQ-00073,submitted,2019-05-13,taslima.khatun@smep.example,
+REQ-00073,notified,2019-05-13,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00073,approved,2019-05-14,sabrina.chowdhury@smep.example,
+REQ-00073,dispatched,2019-05-15,popy.sarkar@smep.example,Full dispatch
+REQ-00073,received,2019-05-18,taslima.khatun@smep.example,
+REQ-00074,submitted,2019-05-14,lima.begum@smep.example,
+REQ-00074,approved,2019-05-14,system,Automatic follow-up for the balance of REQ-00071
+REQ-00074,dispatched,2019-05-19,popy.sarkar@smep.example,Full dispatch
+REQ-00074,received,2019-05-20,lima.begum@smep.example,
+REQ-00075,submitted,2019-05-14,habibur.rahman@smep.example,
+REQ-00075,notified,2019-05-14,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00075,approved,2019-05-15,mahmudur.rahman@smep.example,
+REQ-00075,dispatched,2019-05-16,delwar.hossain@smep.example,Full dispatch
+REQ-00075,received,2019-05-19,habibur.rahman@smep.example,
+REQ-00076,submitted,2019-05-14,sohel.rana@smep.example,
+REQ-00076,notified,2019-05-14,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00076,approved,2019-05-15,kamrul.hasan@smep.example,
+REQ-00076,dispatched,2019-05-16,popy.sarkar@smep.example,Full dispatch
+REQ-00076,received,2019-05-17,sohel.rana@smep.example,
+REQ-00077,submitted,2019-05-14,delwar.hossain@smep.example,
+REQ-00077,notified,2019-05-14,system,Phone notification sent to monir.hossain@smep.example
+REQ-00077,approved,2019-05-15,monir.hossain@smep.example,
+REQ-00077,dispatched,2019-05-16,rehana.akter@smep.example,Full dispatch
+REQ-00077,received,2019-05-18,delwar.hossain@smep.example,
+REQ-00078,submitted,2019-05-15,sohel.rana@smep.example,
+REQ-00078,notified,2019-05-15,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00078,approved,2019-05-16,kamrul.hasan@smep.example,
+REQ-00078,dispatched,2019-05-18,delwar.hossain@smep.example,Full dispatch
+REQ-00078,received,2019-05-19,sohel.rana@smep.example,
+REQ-00079,submitted,2019-05-15,delwar.hossain@smep.example,
+REQ-00079,notified,2019-05-15,system,Phone notification sent to monir.hossain@smep.example
+REQ-00079,approved,2019-05-16,monir.hossain@smep.example,
+REQ-00079,dispatched,2019-05-18,rehana.akter@smep.example,Full dispatch
+REQ-00079,received,2019-05-20,delwar.hossain@smep.example,
+REQ-00080,released,2019-05-16,arif.hossain@smep.example,
+REQ-00080,pinged,2019-05-16,system,Warehouse notified to arrange delivery
+REQ-00080,delivered,2019-05-18,delwar.hossain@smep.example,
+REQ-00081,submitted,2019-05-16,arif.hossain@smep.example,
+REQ-00081,notified,2019-05-16,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00081,approved,2019-05-18,sabrina.chowdhury@smep.example,
+REQ-00081,dispatched,2019-05-19,popy.sarkar@smep.example,Full dispatch
+REQ-00081,received,2019-05-20,arif.hossain@smep.example,
+REQ-00082,released,2019-05-18,imran.kabir@smep.example,
+REQ-00082,pinged,2019-05-18,system,Warehouse notified to arrange delivery
+REQ-00082,delivered,2019-05-19,popy.sarkar@smep.example,
+REQ-00083,submitted,2019-05-19,delwar.hossain@smep.example,
+REQ-00083,notified,2019-05-19,system,Phone notification sent to monir.hossain@smep.example
+REQ-00083,approved,2019-05-22,monir.hossain@smep.example,
+REQ-00083,dispatched,2019-05-23,rehana.akter@smep.example,Full dispatch
+REQ-00083,received,2019-05-27,delwar.hossain@smep.example,
+REQ-00084,submitted,2019-05-20,sohel.rana@smep.example,
+REQ-00084,notified,2019-05-20,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00084,approved,2019-05-26,sabrina.chowdhury@smep.example,
+REQ-00084,dispatched,2019-05-27,popy.sarkar@smep.example,Full dispatch
+REQ-00084,received,2019-05-28,sohel.rana@smep.example,
+REQ-00085,submitted,2019-05-21,arif.hossain@smep.example,
+REQ-00085,notified,2019-05-21,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00085,approved,2019-05-27,sabrina.chowdhury@smep.example,
+REQ-00085,dispatched,2019-05-28,popy.sarkar@smep.example,Full dispatch
+REQ-00085,received,2019-05-29,arif.hossain@smep.example,
+REQ-00086,submitted,2019-05-21,sohel.rana@smep.example,
+REQ-00086,notified,2019-05-21,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00086,approved,2019-05-22,kamrul.hasan@smep.example,
+REQ-00086,dispatched,2019-05-23,popy.sarkar@smep.example,Full dispatch
+REQ-00086,received,2019-05-25,sohel.rana@smep.example,
+REQ-00087,submitted,2019-05-25,habibur.rahman@smep.example,
+REQ-00087,notified,2019-05-25,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00087,approved,2019-05-26,mahmudur.rahman@smep.example,
+REQ-00087,dispatched,2019-05-27,delwar.hossain@smep.example,Full dispatch
+REQ-00087,received,2019-05-28,habibur.rahman@smep.example,
+REQ-00088,submitted,2019-05-25,zahid.hasan@smep.example,
+REQ-00088,notified,2019-05-25,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00088,rejected,2019-05-26,mahmudur.rahman@smep.example,"Wrong item, resubmit"
+REQ-00089,released,2019-05-26,zahid.hasan@smep.example,
+REQ-00089,pinged,2019-05-26,system,Warehouse notified to arrange delivery
+REQ-00089,delivered,2019-05-27,popy.sarkar@smep.example,
+REQ-00090,submitted,2019-05-26,zahid.hasan@smep.example,
+REQ-00090,notified,2019-05-26,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00090,approved,2019-05-27,mahmudur.rahman@smep.example,
+REQ-00090,dispatched,2019-05-28,delwar.hossain@smep.example,Full dispatch
+REQ-00090,received,2019-05-30,zahid.hasan@smep.example,
+REQ-00091,submitted,2019-05-26,delwar.hossain@smep.example,
+REQ-00091,notified,2019-05-26,system,Phone notification sent to monir.hossain@smep.example
+REQ-00091,approved,2019-05-28,monir.hossain@smep.example,
+REQ-00091,dispatched,2019-05-29,monir.hossain@smep.example,Full dispatch
+REQ-00091,received,2019-05-30,delwar.hossain@smep.example,
+REQ-00092,submitted,2019-05-27,mitu.akter@smep.example,
+REQ-00092,notified,2019-05-27,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00092,approved,2019-05-29,sabrina.chowdhury@smep.example,
+REQ-00092,dispatched,2019-05-30,popy.sarkar@smep.example,Partial dispatch
+REQ-00092,follow_up_created,2019-05-30,system,REQ-00096
+REQ-00092,received,2019-06-01,mitu.akter@smep.example,
+REQ-00093,submitted,2019-05-28,rumana.parvin@smep.example,
+REQ-00093,notified,2019-05-28,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00093,approved,2019-05-29,sabrina.chowdhury@smep.example,
+REQ-00093,dispatched,2019-05-30,popy.sarkar@smep.example,Full dispatch
+REQ-00093,received,2019-06-02,rumana.parvin@smep.example,
+REQ-00094,submitted,2019-05-28,delwar.hossain@smep.example,
+REQ-00094,notified,2019-05-28,system,Phone notification sent to monir.hossain@smep.example
+REQ-00094,approved,2019-05-29,monir.hossain@smep.example,
+REQ-00094,dispatched,2019-05-30,rehana.akter@smep.example,Full dispatch
+REQ-00094,received,2019-06-01,delwar.hossain@smep.example,
+REQ-00095,submitted,2019-05-29,rumana.parvin@smep.example,
+REQ-00095,notified,2019-05-29,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00095,approved,2019-05-30,sabrina.chowdhury@smep.example,
+REQ-00095,dispatched,2019-06-01,delwar.hossain@smep.example,Full dispatch
+REQ-00095,received,2019-06-03,rumana.parvin@smep.example,
+REQ-00096,submitted,2019-05-30,mitu.akter@smep.example,
+REQ-00096,approved,2019-05-30,system,Automatic follow-up for the balance of REQ-00092
+REQ-00096,dispatched,2019-06-06,delwar.hossain@smep.example,Full dispatch
+REQ-00096,received,2019-06-09,mitu.akter@smep.example,
+REQ-00097,submitted,2019-05-30,arif.hossain@smep.example,
+REQ-00097,notified,2019-05-30,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00097,approved,2019-06-01,sabrina.chowdhury@smep.example,
+REQ-00097,dispatched,2019-06-02,popy.sarkar@smep.example,Partial dispatch
+REQ-00097,follow_up_created,2019-06-02,system,REQ-00100
+REQ-00097,received,2019-06-04,arif.hossain@smep.example,
+REQ-00098,submitted,2019-05-30,delwar.hossain@smep.example,
+REQ-00098,notified,2019-05-30,system,Phone notification sent to monir.hossain@smep.example
+REQ-00098,approved,2019-06-01,monir.hossain@smep.example,
+REQ-00098,dispatched,2019-06-02,rehana.akter@smep.example,Full dispatch
+REQ-00098,received,2019-06-05,delwar.hossain@smep.example,
+REQ-00099,submitted,2019-06-01,arif.hossain@smep.example,
+REQ-00099,notified,2019-06-01,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00099,approved,2019-06-02,sabrina.chowdhury@smep.example,
+REQ-00099,dispatched,2019-06-03,popy.sarkar@smep.example,Full dispatch
+REQ-00099,received,2019-06-04,arif.hossain@smep.example,
+REQ-00100,submitted,2019-06-02,arif.hossain@smep.example,
+REQ-00100,approved,2019-06-02,system,Automatic follow-up for the balance of REQ-00097
+REQ-00100,dispatched,2019-06-09,popy.sarkar@smep.example,Full dispatch
+REQ-00100,received,2019-06-10,arif.hossain@smep.example,
+REQ-00101,submitted,2019-06-02,delwar.hossain@smep.example,
+REQ-00101,notified,2019-06-02,system,Phone notification sent to monir.hossain@smep.example
+REQ-00101,approved,2019-06-03,monir.hossain@smep.example,
+REQ-00101,dispatched,2019-06-04,rehana.akter@smep.example,Full dispatch
+REQ-00101,received,2019-06-08,delwar.hossain@smep.example,
+REQ-00102,submitted,2019-06-04,shapla.das@smep.example,
+REQ-00102,notified,2019-06-04,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00102,approved,2019-06-08,nusrat.jahan@smep.example,
+REQ-00102,dispatched,2019-06-09,popy.sarkar@smep.example,Full dispatch
+REQ-00102,received,2019-06-10,shapla.das@smep.example,
+REQ-00103,submitted,2019-06-04,zahid.hasan@smep.example,
+REQ-00103,notified,2019-06-04,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00103,approved,2019-06-08,mahmudur.rahman@smep.example,
+REQ-00103,dispatched,2019-06-09,popy.sarkar@smep.example,Full dispatch
+REQ-00103,received,2019-06-11,zahid.hasan@smep.example,
+REQ-00104,submitted,2019-06-05,imran.kabir@smep.example,
+REQ-00104,notified,2019-06-05,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00104,approved,2019-06-09,nusrat.jahan@smep.example,
+REQ-00104,dispatched,2019-06-10,delwar.hossain@smep.example,Full dispatch
+REQ-00104,received,2019-06-11,imran.kabir@smep.example,
+REQ-00105,released,2019-06-06,rumana.parvin@smep.example,
+REQ-00105,pinged,2019-06-06,system,Warehouse notified to arrange delivery
+REQ-00105,delivered,2019-06-10,delwar.hossain@smep.example,
+REQ-00106,submitted,2019-06-06,arif.hossain@smep.example,
+REQ-00106,notified,2019-06-06,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00106,approved,2019-06-08,kamrul.hasan@smep.example,
+REQ-00106,dispatched,2019-06-09,delwar.hossain@smep.example,Full dispatch
+REQ-00106,received,2019-06-11,arif.hossain@smep.example,
+REQ-00107,submitted,2019-06-08,arif.hossain@smep.example,
+REQ-00107,notified,2019-06-08,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00107,approved,2019-06-10,sabrina.chowdhury@smep.example,
+REQ-00107,dispatched,2019-06-11,popy.sarkar@smep.example,Full dispatch
+REQ-00107,received,2019-06-12,arif.hossain@smep.example,
+REQ-00108,submitted,2019-06-09,delwar.hossain@smep.example,
+REQ-00108,notified,2019-06-09,system,Phone notification sent to monir.hossain@smep.example
+REQ-00108,approved,2019-06-10,monir.hossain@smep.example,
+REQ-00108,dispatched,2019-06-11,monir.hossain@smep.example,Full dispatch
+REQ-00108,received,2019-06-13,delwar.hossain@smep.example,
+REQ-00109,submitted,2019-06-10,habibur.rahman@smep.example,
+REQ-00109,notified,2019-06-10,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00109,approved,2019-06-18,sabrina.chowdhury@smep.example,
+REQ-00109,dispatched,2019-06-19,popy.sarkar@smep.example,Full dispatch
+REQ-00109,received,2019-06-22,habibur.rahman@smep.example,
+REQ-00110,submitted,2019-06-10,delwar.hossain@smep.example,
+REQ-00110,notified,2019-06-10,system,Phone notification sent to monir.hossain@smep.example
+REQ-00110,approved,2019-06-12,monir.hossain@smep.example,
+REQ-00110,dispatched,2019-06-13,monir.hossain@smep.example,Full dispatch
+REQ-00110,received,2019-06-16,delwar.hossain@smep.example,
+REQ-00111,submitted,2019-06-15,taslima.khatun@smep.example,
+REQ-00111,notified,2019-06-15,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00111,approved,2019-06-16,sabrina.chowdhury@smep.example,
+REQ-00111,dispatched,2019-06-17,popy.sarkar@smep.example,Full dispatch
+REQ-00111,received,2019-06-18,taslima.khatun@smep.example,
+REQ-00112,submitted,2019-06-15,shapla.das@smep.example,
+REQ-00112,notified,2019-06-15,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00112,approved,2019-06-16,nusrat.jahan@smep.example,
+REQ-00112,dispatched,2019-06-17,delwar.hossain@smep.example,Full dispatch
+REQ-00112,received,2019-06-18,shapla.das@smep.example,
+REQ-00113,released,2019-06-16,rumana.parvin@smep.example,
+REQ-00113,pinged,2019-06-16,system,Warehouse notified to arrange delivery
+REQ-00113,delivered,2019-06-19,popy.sarkar@smep.example,
+REQ-00114,submitted,2019-06-16,shapla.das@smep.example,
+REQ-00114,notified,2019-06-16,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00114,approved,2019-06-17,nusrat.jahan@smep.example,
+REQ-00114,dispatched,2019-06-18,delwar.hossain@smep.example,Full dispatch
+REQ-00114,received,2019-06-19,shapla.das@smep.example,
+REQ-00115,submitted,2019-06-16,taslima.khatun@smep.example,
+REQ-00115,notified,2019-06-16,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00115,approved,2019-06-17,kamrul.hasan@smep.example,
+REQ-00115,dispatched,2019-06-18,popy.sarkar@smep.example,Partial dispatch
+REQ-00115,follow_up_created,2019-06-18,system,REQ-00117
+REQ-00115,received,2019-06-19,taslima.khatun@smep.example,
+REQ-00116,submitted,2019-06-17,habibur.rahman@smep.example,
+REQ-00116,notified,2019-06-17,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00116,approved,2019-06-18,sabrina.chowdhury@smep.example,
+REQ-00116,dispatched,2019-06-19,popy.sarkar@smep.example,Full dispatch
+REQ-00116,received,2019-06-22,habibur.rahman@smep.example,
+REQ-00117,submitted,2019-06-18,taslima.khatun@smep.example,
+REQ-00117,approved,2019-06-18,system,Automatic follow-up for the balance of REQ-00115
+REQ-00117,dispatched,2019-06-23,delwar.hossain@smep.example,Full dispatch
+REQ-00117,received,2019-06-24,taslima.khatun@smep.example,
+REQ-00118,submitted,2019-06-18,delwar.hossain@smep.example,
+REQ-00118,notified,2019-06-18,system,Phone notification sent to monir.hossain@smep.example
+REQ-00118,approved,2019-06-19,monir.hossain@smep.example,
+REQ-00118,dispatched,2019-06-20,monir.hossain@smep.example,Full dispatch
+REQ-00118,received,2019-06-22,delwar.hossain@smep.example,
+REQ-00119,submitted,2019-06-19,taslima.khatun@smep.example,
+REQ-00119,notified,2019-06-19,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00119,approved,2019-06-20,sabrina.chowdhury@smep.example,
+REQ-00119,dispatched,2019-06-22,delwar.hossain@smep.example,Full dispatch
+REQ-00119,received,2019-06-23,taslima.khatun@smep.example,
+REQ-00120,submitted,2019-06-19,delwar.hossain@smep.example,
+REQ-00120,notified,2019-06-19,system,Phone notification sent to monir.hossain@smep.example
+REQ-00120,approved,2019-06-20,monir.hossain@smep.example,
+REQ-00120,dispatched,2019-06-22,rehana.akter@smep.example,Full dispatch
+REQ-00120,received,2019-06-24,delwar.hossain@smep.example,
+REQ-00121,submitted,2019-06-20,zahid.hasan@smep.example,
+REQ-00121,notified,2019-06-20,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00121,rejected,2019-06-24,mahmudur.rahman@smep.example,Use stock already on site
+REQ-00122,submitted,2019-06-22,taslima.khatun@smep.example,
+REQ-00122,notified,2019-06-22,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00122,approved,2019-06-25,sabrina.chowdhury@smep.example,
+REQ-00122,dispatched,2019-06-26,delwar.hossain@smep.example,Full dispatch
+REQ-00122,received,2019-06-27,taslima.khatun@smep.example,
+REQ-00123,submitted,2019-06-22,rumana.parvin@smep.example,
+REQ-00123,notified,2019-06-22,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00123,approved,2019-06-24,nusrat.jahan@smep.example,
+REQ-00123,dispatched,2019-06-25,delwar.hossain@smep.example,Partial dispatch
+REQ-00123,follow_up_created,2019-06-25,system,REQ-00125
+REQ-00123,received,2019-06-26,rumana.parvin@smep.example,
+REQ-00124,submitted,2019-06-24,lima.begum@smep.example,
+REQ-00124,notified,2019-06-24,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00124,approved,2019-06-27,mahmudur.rahman@smep.example,
+REQ-00124,dispatched,2019-06-29,popy.sarkar@smep.example,Full dispatch
+REQ-00124,received,2019-06-30,lima.begum@smep.example,
+REQ-00125,submitted,2019-06-25,rumana.parvin@smep.example,
+REQ-00125,approved,2019-06-25,system,Automatic follow-up for the balance of REQ-00123
+REQ-00125,dispatched,2019-07-01,delwar.hossain@smep.example,Full dispatch
+REQ-00125,received,2019-07-02,rumana.parvin@smep.example,
+REQ-00126,submitted,2019-06-25,delwar.hossain@smep.example,
+REQ-00126,notified,2019-06-25,system,Phone notification sent to monir.hossain@smep.example
+REQ-00126,approved,2019-06-26,monir.hossain@smep.example,
+REQ-00126,dispatched,2019-06-27,monir.hossain@smep.example,Full dispatch
+REQ-00126,received,2019-06-30,delwar.hossain@smep.example,
+REQ-00127,submitted,2019-06-27,mitu.akter@smep.example,
+REQ-00127,notified,2019-06-27,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00127,approved,2019-06-29,sabrina.chowdhury@smep.example,
+REQ-00127,dispatched,2019-06-30,delwar.hossain@smep.example,Full dispatch
+REQ-00127,received,2019-07-02,mitu.akter@smep.example,
+REQ-00128,submitted,2019-06-29,delwar.hossain@smep.example,
+REQ-00128,notified,2019-06-29,system,Phone notification sent to monir.hossain@smep.example
+REQ-00128,approved,2019-06-30,monir.hossain@smep.example,
+REQ-00128,dispatched,2019-07-02,monir.hossain@smep.example,Full dispatch
+REQ-00128,received,2019-07-03,delwar.hossain@smep.example,
+REQ-00129,released,2019-06-30,mitu.akter@smep.example,
+REQ-00129,pinged,2019-06-30,system,Warehouse notified to arrange delivery
+REQ-00129,delivered,2019-07-02,delwar.hossain@smep.example,
+REQ-00130,submitted,2019-06-30,taslima.khatun@smep.example,
+REQ-00130,notified,2019-06-30,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00130,approved,2019-07-01,kamrul.hasan@smep.example,
+REQ-00130,dispatched,2019-07-02,popy.sarkar@smep.example,Full dispatch
+REQ-00130,received,2019-07-04,taslima.khatun@smep.example,
+REQ-00131,submitted,2019-07-01,delwar.hossain@smep.example,
+REQ-00131,notified,2019-07-01,system,Phone notification sent to monir.hossain@smep.example
+REQ-00131,rejected,2019-07-02,monir.hossain@smep.example,"Wrong item, resubmit"
+REQ-00132,submitted,2019-07-03,rumana.parvin@smep.example,
+REQ-00132,notified,2019-07-03,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00132,approved,2019-07-10,nusrat.jahan@smep.example,
+REQ-00132,dispatched,2019-07-11,delwar.hossain@smep.example,Full dispatch
+REQ-00132,received,2019-07-14,rumana.parvin@smep.example,
+REQ-00133,submitted,2019-07-04,taslima.khatun@smep.example,
+REQ-00133,notified,2019-07-04,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00133,approved,2019-07-07,kamrul.hasan@smep.example,
+REQ-00133,dispatched,2019-07-08,delwar.hossain@smep.example,Full dispatch
+REQ-00133,received,2019-07-09,taslima.khatun@smep.example,
+REQ-00134,released,2019-07-06,shapla.das@smep.example,
+REQ-00134,pinged,2019-07-06,system,Warehouse notified to arrange delivery
+REQ-00134,delivered,2019-07-08,delwar.hossain@smep.example,
+REQ-00135,submitted,2019-07-06,habibur.rahman@smep.example,
+REQ-00135,notified,2019-07-06,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00135,approved,2019-07-07,sabrina.chowdhury@smep.example,
+REQ-00135,dispatched,2019-07-08,popy.sarkar@smep.example,Full dispatch
+REQ-00135,received,2019-07-09,habibur.rahman@smep.example,
+REQ-00136,released,2019-07-08,taslima.khatun@smep.example,
+REQ-00136,pinged,2019-07-08,system,Warehouse notified to arrange delivery
+REQ-00136,delivered,2019-07-10,popy.sarkar@smep.example,
+REQ-00137,submitted,2019-07-09,taslima.khatun@smep.example,
+REQ-00137,notified,2019-07-09,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00137,approved,2019-07-10,kamrul.hasan@smep.example,
+REQ-00137,dispatched,2019-07-11,popy.sarkar@smep.example,Full dispatch
+REQ-00137,received,2019-07-14,taslima.khatun@smep.example,
+REQ-00138,submitted,2019-07-11,sohel.rana@smep.example,
+REQ-00138,notified,2019-07-11,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00138,approved,2019-07-13,nusrat.jahan@smep.example,
+REQ-00138,dispatched,2019-07-14,popy.sarkar@smep.example,Partial dispatch
+REQ-00138,follow_up_created,2019-07-14,system,REQ-00140
+REQ-00138,received,2019-07-15,sohel.rana@smep.example,
+REQ-00139,submitted,2019-07-13,arif.hossain@smep.example,
+REQ-00139,notified,2019-07-13,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00139,approved,2019-07-16,kamrul.hasan@smep.example,
+REQ-00139,dispatched,2019-07-17,delwar.hossain@smep.example,Full dispatch
+REQ-00139,received,2019-07-18,arif.hossain@smep.example,
+REQ-00140,submitted,2019-07-14,sohel.rana@smep.example,
+REQ-00140,approved,2019-07-14,system,Automatic follow-up for the balance of REQ-00138
+REQ-00140,dispatched,2019-07-18,popy.sarkar@smep.example,Full dispatch
+REQ-00140,received,2019-07-20,sohel.rana@smep.example,
+REQ-00141,submitted,2019-07-14,delwar.hossain@smep.example,
+REQ-00141,notified,2019-07-14,system,Phone notification sent to monir.hossain@smep.example
+REQ-00141,approved,2019-07-15,monir.hossain@smep.example,
+REQ-00141,dispatched,2019-07-16,rehana.akter@smep.example,Full dispatch
+REQ-00141,received,2019-07-17,delwar.hossain@smep.example,
+REQ-00142,submitted,2019-07-15,imran.kabir@smep.example,
+REQ-00142,notified,2019-07-15,system,Phone notification sent to mahmudur.rahman@smep.example
+REQ-00142,approved,2019-07-16,mahmudur.rahman@smep.example,
+REQ-00142,dispatched,2019-07-17,popy.sarkar@smep.example,Full dispatch
+REQ-00142,received,2019-07-20,imran.kabir@smep.example,
+REQ-00143,submitted,2019-07-16,taslima.khatun@smep.example,
+REQ-00143,notified,2019-07-16,system,Phone notification sent to kamrul.hasan@smep.example
+REQ-00143,approved,2019-07-17,kamrul.hasan@smep.example,
+REQ-00143,dispatched,2019-07-18,delwar.hossain@smep.example,Full dispatch
+REQ-00143,received,2019-07-21,taslima.khatun@smep.example,
+REQ-00144,submitted,2019-07-17,habibur.rahman@smep.example,
+REQ-00144,notified,2019-07-17,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00144,approved,2019-07-20,sabrina.chowdhury@smep.example,
+REQ-00144,dispatched,2019-07-21,delwar.hossain@smep.example,Full dispatch
+REQ-00144,received,2019-07-22,habibur.rahman@smep.example,
+REQ-00145,submitted,2019-07-17,zahid.hasan@smep.example,
+REQ-00145,notified,2019-07-17,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00145,approved,2019-07-18,sabrina.chowdhury@smep.example,
+REQ-00145,dispatched,2019-07-20,delwar.hossain@smep.example,Full dispatch
+REQ-00145,received,2019-07-21,zahid.hasan@smep.example,
+REQ-00146,submitted,2019-07-18,habibur.rahman@smep.example,
+REQ-00146,notified,2019-07-18,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00146,approved,2019-07-20,sabrina.chowdhury@smep.example,
+REQ-00146,dispatched,2019-07-21,delwar.hossain@smep.example,Full dispatch
+REQ-00146,received,2019-07-23,habibur.rahman@smep.example,
+REQ-00147,released,2019-07-20,zahid.hasan@smep.example,
+REQ-00147,pinged,2019-07-20,system,Warehouse notified to arrange delivery
+REQ-00147,delivered,2019-07-23,delwar.hossain@smep.example,
+REQ-00148,submitted,2019-07-20,delwar.hossain@smep.example,
+REQ-00148,notified,2019-07-20,system,Phone notification sent to monir.hossain@smep.example
+REQ-00148,approved,2019-07-21,monir.hossain@smep.example,
+REQ-00148,dispatched,2019-07-22,rehana.akter@smep.example,Full dispatch
+REQ-00148,received,2019-07-24,delwar.hossain@smep.example,
+REQ-00149,submitted,2019-07-21,sohel.rana@smep.example,
+REQ-00149,notified,2019-07-21,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00149,approved,2019-07-22,nusrat.jahan@smep.example,
+REQ-00149,dispatched,2019-07-23,popy.sarkar@smep.example,Full dispatch
+REQ-00149,received,2019-07-24,sohel.rana@smep.example,
+REQ-00150,submitted,2019-07-25,sohel.rana@smep.example,
+REQ-00150,notified,2019-07-25,system,Phone notification sent to nusrat.jahan@smep.example
+REQ-00150,approved,2019-07-27,nusrat.jahan@smep.example,
+REQ-00150,dispatched,2019-07-28,popy.sarkar@smep.example,Full dispatch
+REQ-00150,received,2019-07-29,sohel.rana@smep.example,
+REQ-00151,submitted,2019-07-28,mitu.akter@smep.example,
+REQ-00151,notified,2019-07-28,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00151,approved,2019-07-29,sabrina.chowdhury@smep.example,
+REQ-00151,dispatched,2019-07-30,delwar.hossain@smep.example,Full dispatch
+REQ-00151,received,2019-07-31,mitu.akter@smep.example,
+REQ-00152,submitted,2019-07-29,zahid.hasan@smep.example,
+REQ-00152,notified,2019-07-29,system,Phone notification sent to sabrina.chowdhury@smep.example
+REQ-00153,submitted,2019-07-30,delwar.hossain@smep.example,
+REQ-00153,notified,2019-07-30,system,Phone notification sent to monir.hossain@smep.example

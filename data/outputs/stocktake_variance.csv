@@ -1,0 +1,17 @@
+stock_take_id,date,item_id,unit,system_qty,counted_qty,difference,value_bdt,counted_by
+ST-001,2019-03-16,IT-004,m3,160.0,159.0,-1.0,-4200.0,delwar.hossain@smep.example
+ST-001,2019-03-16,IT-008,kg,4500.0,4480.0,-20.0,-1560.0,delwar.hossain@smep.example
+ST-002,2019-03-30,IT-010,pcs,2740.0,2709.0,-31.0,-1085.0,delwar.hossain@smep.example
+ST-003,2019-04-13,IT-001,bag,965.0,949.0,-16.0,-8320.0,popy.sarkar@smep.example
+ST-003,2019-04-13,IT-008,kg,1930.0,1925.0,-5.0,-390.0,popy.sarkar@smep.example
+ST-004,2019-04-27,IT-010,pcs,2274.0,2281.0,7.0,245.0,popy.sarkar@smep.example
+ST-005,2019-05-11,IT-009,m,58.0,57.0,-1.0,-6800.0,delwar.hossain@smep.example
+ST-005,2019-05-11,IT-010,pcs,2281.0,2284.0,3.0,105.0,delwar.hossain@smep.example
+ST-006,2019-05-25,IT-001,bag,403.0,343.0,-60.0,-31200.0,delwar.hossain@smep.example
+ST-007,2019-06-08,IT-003,m3,144.0,145.0,1.0,1400.0,delwar.hossain@smep.example
+ST-007,2019-06-08,IT-012,m3,145.0,144.0,-1.0,-2600.0,delwar.hossain@smep.example
+ST-008,2019-06-22,IT-001,bag,901.0,889.0,-12.0,-6240.0,delwar.hossain@smep.example
+ST-008,2019-06-22,IT-008,kg,4500.0,4417.0,-83.0,-6474.0,delwar.hossain@smep.example
+ST-009,2019-07-06,IT-006,pcs,4549.0,4505.0,-44.0,-4180.0,delwar.hossain@smep.example
+ST-010,2019-07-20,IT-006,pcs,3032.0,2976.0,-56.0,-5320.0,delwar.hossain@smep.example
+ST-010,2019-07-20,IT-007,pcs,415.0,408.0,-7.0,-1540.0,delwar.hossain@smep.example

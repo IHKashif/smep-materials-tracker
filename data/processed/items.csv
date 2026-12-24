@@ -1,0 +1,21 @@
+item_id,name,unit,unit_price_bdt,category
+IT-001,Cement (50 kg bag),bag,520,material
+IT-002,"Bricks, first class",1000 pcs,9500,material
+IT-003,"Sand, coarse",m3,1400,material
+IT-004,Stone chips,m3,4200,material
+IT-005,Gabion box (2 x 1 x 1 m),pcs,3800,material
+IT-006,Geo-bag (250 kg),pcs,95,material
+IT-007,Bamboo pole (6 m),pcs,220,material
+IT-008,Reinforcement steel,kg,78,material
+IT-009,RCC culvert pipe (900 mm),m,6800,material
+IT-010,Sandbag,pcs,35,material
+IT-011,Geotextile fabric,m2,140,material
+IT-012,Brick chips,m3,2600,material
+LAB-001,"Labour, unskilled",man-day,600,labour
+LAB-002,"Labour, skilled (mason)",man-day,900,labour
+MCH-EXC,Excavator,machine-day,18000,machinery
+MCH-ROL,Roller,machine-day,12000,machinery
+MCH-DOZ,Bulldozer,machine-day,22000,machinery
+MCH-GRD,Grader,machine-day,20000,machinery
+MCH-TRT,Tractor trailer,machine-day,6000,machinery
+IT-013,Cement 50kg bag,bag,520,material

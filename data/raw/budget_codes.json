@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "exported_on": "2019-07-31",
+    "source": "SMEP materials tracker (fictional data)"
+  },
+  "records": [
+    {
+      "budget_code": "BC-2019-ENG-01",
+      "description": "Drainage and flood mitigation"
+    },
+    {
+      "budget_code": "BC-2019-ENG-02",
+      "description": "Vehicle access maintenance"
+    },
+    {
+      "budget_code": "BC-2019-ENG-03",
+      "description": "Site preparation"
+    },
+    {
+      "budget_code": "BC-2019-ENG-04",
+      "description": "Materials pre-positioning"
+    }
+  ]
+}

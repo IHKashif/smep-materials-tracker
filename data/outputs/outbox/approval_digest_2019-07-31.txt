@@ -1,0 +1,9 @@
+Daily approval digest, 2019-07-31
+
+To: Monir Hossain <monir.hossain@smep.example>
+You have 1 request(s) awaiting your response:
+  - REQ-00153 (restock), submitted 2019-07-30
+
+To: Sabrina Chowdhury <sabrina.chowdhury@smep.example>
+You have 1 request(s) awaiting your response:
+  - REQ-00152 (site, SMEP-P-014), submitted 2019-07-29

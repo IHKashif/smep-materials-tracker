@@ -1,0 +1,13 @@
+check,severity,table,record,detail
+Broken link,error,request_lines,REQ-00018,item_id 'IT-099' does not exist
+Diary by unassigned engineer,error,diary,DIA-00121,arif.hossain@smep.example is not attached to SMEP-P-005
+Dispatch from expired PO,error,po_dispatch_lines,PO-0001,"IT-001 dispatched on 2019-05-29, PO expired 2019-05-22 (request REQ-00091)"
+PO over-dispatched,error,po_dispatch_lines,PO-0013,IT-002 dispatched 3.5 above the ordered quantity
+Stock does not reconcile,error,warehouse_stock,IT-006,"System shows 2481, movements add up to 2446 (difference +35)"
+Unit mismatch,error,boq_lines,SMEP-P-003,IT-001 recorded in 'kg' but the item list uses 'bag'
+Weights not 100%,error,activities,SMEP-P-008,"Activity weights add up to 95%, so the project can never show 100% complete"
+Activity overrun,warning,activities,SMEP-P-004-A1,7355.8 m2 done against 7200 planned (102.2%)
+Activity overrun,warning,activities,SMEP-P-004-A2,2308.5 m3 done against 2250 planned (102.6%)
+Duplicate item,warning,items,IT-013,Looks like a duplicate of IT-001 ('Cement 50kg bag')
+Waiting for approval,warning,requests,REQ-00152,"Submitted 2019-07-29, still waiting for sabrina.chowdhury@smep.example"
+Waiting for approval,warning,requests,REQ-00153,"Submitted 2019-07-30, still waiting for monir.hossain@smep.example"

@@ -1,0 +1,15 @@
+project_no,name,budget_code,camp,project_engineer,planned_start,planned_end,status,completed_on,pct_complete,weights_total,time_elapsed_pct,schedule,slip_days,planned_cost_bdt,actual_cost_bdt,earned_value_bdt,cost_performance
+SMEP-P-001,"Primary drainage channel clearing, Camp 14",BC-2019-ENG-01,14,mahmudur.rahman@smep.example,2019-03-03,2019-05-12,completed,2019-05-16,100.0,100,100.0,finished late,4.0,3715000.0,3806532.0,3715000.0,0.98
+SMEP-P-002,"Access road rehabilitation (brick-paved), Camp 4",BC-2019-ENG-02,4,sabrina.chowdhury@smep.example,2019-03-09,2019-06-01,completed,2019-06-16,100.0,100,100.0,finished late,15.0,3043600.0,3128829.0,3043600.0,0.97
+SMEP-P-003,"Culvert and crossing repair, Camp 22",BC-2019-ENG-02,22,kamrul.hasan@smep.example,2019-03-16,2019-05-11,completed,2019-05-18,100.0,100,100.0,finished late,7.0,1603600.0,1648163.0,1603600.0,0.97
+SMEP-P-004,"Site preparation and slope stabilisation, Camp 27",BC-2019-ENG-03,27,nusrat.jahan@smep.example,2019-03-23,2019-05-25,completed,2019-05-26,100.0,100,100.0,finished late,1.0,1542865.0,1574988.0,1542865.0,0.98
+SMEP-P-005,"Primary drainage channel clearing, Camp 9",BC-2019-ENG-01,9,mahmudur.rahman@smep.example,2019-04-02,2019-06-18,completed,2019-06-30,100.0,100,100.0,finished late,12.0,4465200.0,4586670.0,4465200.0,0.97
+SMEP-P-006,"Access road rehabilitation (brick-paved), Camp 18",BC-2019-ENG-02,18,sabrina.chowdhury@smep.example,2019-04-10,2019-07-10,completed,2019-07-08,100.0,100,100.0,finished on time,-2.0,3812500.0,3891997.0,3812500.0,0.98
+SMEP-P-007,"Culvert and crossing repair, Camp 1",BC-2019-ENG-02,1,kamrul.hasan@smep.example,2019-04-17,2019-06-05,completed,2019-06-06,99.8,100,100.0,finished late,1.0,1154600.0,1164431.0,1152291.0,0.99
+SMEP-P-008,"Site preparation and slope stabilisation, Camp 31",BC-2019-ENG-03,31,nusrat.jahan@smep.example,2019-04-27,2019-07-06,completed,2019-07-06,95.0,95,100.0,finished on time,0.0,1877915.0,1901524.0,1784019.0,0.94
+SMEP-P-009,"Primary drainage channel clearing, Camp 26",BC-2019-ENG-01,26,mahmudur.rahman@smep.example,2019-05-12,2019-07-14,completed,2019-07-20,100.0,100,100.0,finished late,6.0,2982800.0,3050022.0,2982800.0,0.98
+SMEP-P-010,"Access road rehabilitation (brick-paved), Camp 11",BC-2019-ENG-02,11,sabrina.chowdhury@smep.example,2019-05-27,2019-08-19,in_progress,,78.6,100,77.4,on track,,3428600.0,2752075.0,2694880.0,0.98
+SMEP-P-011,"Culvert and crossing repair, Camp 16",BC-2019-ENG-02,16,kamrul.hasan@smep.example,2019-06-06,2019-08-01,in_progress,,93.7,100,98.2,on track,,1751300.0,1669817.0,1640968.0,0.98
+SMEP-P-012,"Primary drainage channel clearing, Camp 6",BC-2019-ENG-01,6,nusrat.jahan@smep.example,2019-06-22,2019-08-31,in_progress,,94.0,100,55.7,ahead,,3715000.0,3644221.0,3492100.0,0.96
+SMEP-P-013,"Site preparation and slope stabilisation, Camp 3",BC-2019-ENG-03,3,mahmudur.rahman@smep.example,2019-07-06,2019-09-07,in_progress,,33.7,100,39.7,on track,,1366200.0,467244.0,460409.0,0.99
+SMEP-P-014,"Culvert and crossing repair, Camp 29",BC-2019-ENG-02,29,sabrina.chowdhury@smep.example,2019-07-17,2019-09-11,in_progress,,13.0,100,25.0,behind,,1490100.0,201026.0,193713.0,0.96

@@ -1,0 +1,15 @@
+project_no,budget_code,name,description,camp,project_engineer,planned_start,planned_end,status,completed_on
+SMEP-P-001,BC-2019-ENG-01,"Primary drainage channel clearing, Camp 14","Primary drainage channel clearing works in Camp 14, Ukhia/Teknaf area.",14,mahmudur.rahman@smep.example,2019-03-03,2019-05-12,completed,2019-05-16
+SMEP-P-002,BC-2019-ENG-02,"Access road rehabilitation (brick-paved), Camp 4","Access road rehabilitation (brick-paved) works in Camp 4, Ukhia/Teknaf area.",4,sabrina.chowdhury@smep.example,2019-03-09,2019-06-01,completed,2019-06-16
+SMEP-P-003,BC-2019-ENG-02,"Culvert and crossing repair, Camp 22","Culvert and crossing repair works in Camp 22, Ukhia/Teknaf area.",22,kamrul.hasan@smep.example,2019-03-16,2019-05-11,completed,2019-05-18
+SMEP-P-004,BC-2019-ENG-03,"Site preparation and slope stabilisation, Camp 27","Site preparation and slope stabilisation works in Camp 27, Ukhia/Teknaf area.",27,nusrat.jahan@smep.example,2019-03-23,2019-05-25,completed,2019-05-26
+SMEP-P-005,BC-2019-ENG-01,"Primary drainage channel clearing, Camp 9","Primary drainage channel clearing works in Camp 9, Ukhia/Teknaf area.",9,mahmudur.rahman@smep.example,2019-04-02,2019-06-18,completed,2019-06-30
+SMEP-P-006,BC-2019-ENG-02,"Access road rehabilitation (brick-paved), Camp 18","Access road rehabilitation (brick-paved) works in Camp 18, Ukhia/Teknaf area.",18,sabrina.chowdhury@smep.example,2019-04-10,2019-07-10,completed,2019-07-08
+SMEP-P-007,BC-2019-ENG-02,"Culvert and crossing repair, Camp 1","Culvert and crossing repair works in Camp 1, Ukhia/Teknaf area.",1,kamrul.hasan@smep.example,2019-04-17,2019-06-05,completed,2019-06-06
+SMEP-P-008,BC-2019-ENG-03,"Site preparation and slope stabilisation, Camp 31","Site preparation and slope stabilisation works in Camp 31, Ukhia/Teknaf area.",31,nusrat.jahan@smep.example,2019-04-27,2019-07-06,completed,2019-07-06
+SMEP-P-009,BC-2019-ENG-01,"Primary drainage channel clearing, Camp 26","Primary drainage channel clearing works in Camp 26, Ukhia/Teknaf area.",26,mahmudur.rahman@smep.example,2019-05-12,2019-07-14,completed,2019-07-20
+SMEP-P-010,BC-2019-ENG-02,"Access road rehabilitation (brick-paved), Camp 11","Access road rehabilitation (brick-paved) works in Camp 11, Ukhia/Teknaf area.",11,sabrina.chowdhury@smep.example,2019-05-27,2019-08-19,in_progress,
+SMEP-P-011,BC-2019-ENG-02,"Culvert and crossing repair, Camp 16","Culvert and crossing repair works in Camp 16, Ukhia/Teknaf area.",16,kamrul.hasan@smep.example,2019-06-06,2019-08-01,in_progress,
+SMEP-P-012,BC-2019-ENG-01,"Primary drainage channel clearing, Camp 6","Primary drainage channel clearing works in Camp 6, Ukhia/Teknaf area.",6,nusrat.jahan@smep.example,2019-06-22,2019-08-31,in_progress,
+SMEP-P-013,BC-2019-ENG-03,"Site preparation and slope stabilisation, Camp 3","Site preparation and slope stabilisation works in Camp 3, Ukhia/Teknaf area.",3,mahmudur.rahman@smep.example,2019-07-06,2019-09-07,in_progress,
+SMEP-P-014,BC-2019-ENG-02,"Culvert and crossing repair, Camp 29","Culvert and crossing repair works in Camp 29, Ukhia/Teknaf area.",29,sabrina.chowdhury@smep.example,2019-07-17,2019-09-11,in_progress,

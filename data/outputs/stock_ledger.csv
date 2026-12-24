@@ -1,0 +1,277 @@
+date,item_id,qty_in,qty_out,movement,reference,balance
+2019-03-03,IT-001,1200.0,0.0,opening,opening balance,1200.0
+2019-03-18,IT-001,0.0,75.0,dispatched to site,REQ-00008,1125.0
+2019-03-30,IT-001,0.0,160.0,dispatched to site,REQ-00012,965.0
+2019-04-13,IT-001,0.0,16.0,stock-take adjustment,ST-003,949.0
+2019-04-16,IT-001,0.0,130.0,dispatched to site,REQ-00026,819.0
+2019-04-20,IT-001,0.0,45.0,dispatched to site,REQ-00032,774.0
+2019-04-20,IT-001,0.0,55.0,dispatched to site,REQ-00034,719.0
+2019-04-25,IT-001,0.0,20.0,dispatched to site,REQ-00041,699.0
+2019-04-29,IT-001,0.0,140.0,dispatched to site,REQ-00047,559.0
+2019-05-12,IT-001,0.0,75.0,dispatched to site,REQ-00067,484.0
+2019-05-13,IT-001,0.0,25.0,dispatched to site,REQ-00065,459.0
+2019-05-15,IT-001,0.0,50.0,dispatched to site,REQ-00073,409.0
+2019-05-18,IT-001,0.0,9.0,dispatched to site,REQ-00078,400.0
+2019-05-19,IT-001,3.0,0.0,returned from site,REQ-00082,403.0
+2019-05-25,IT-001,0.0,60.0,stock-take adjustment,ST-006,343.0
+2019-05-30,IT-001,860.0,0.0,restock received,REQ-00091,1203.0
+2019-06-01,IT-001,0.0,15.0,dispatched to site,REQ-00095,1188.0
+2019-06-09,IT-001,0.0,85.0,dispatched to site,REQ-00106,1103.0
+2019-06-10,IT-001,1.0,0.0,returned from site,REQ-00105,1104.0
+2019-06-11,IT-001,0.0,30.0,dispatched to site,REQ-00107,1074.0
+2019-06-18,IT-001,0.0,150.0,dispatched to site,REQ-00115,924.0
+2019-06-19,IT-001,2.0,0.0,returned from site,REQ-00113,926.0
+2019-06-22,IT-001,0.0,25.0,dispatched to site,REQ-00119,901.0
+2019-06-22,IT-001,0.0,12.0,stock-take adjustment,ST-008,889.0
+2019-07-08,IT-001,0.0,120.0,dispatched to site,REQ-00133,769.0
+2019-07-08,IT-001,0.0,50.0,dispatched to site,REQ-00135,719.0
+2019-07-10,IT-001,1.0,0.0,returned from site,REQ-00136,720.0
+2019-07-18,IT-001,0.0,45.0,dispatched to site,REQ-00143,675.0
+2019-07-20,IT-001,0.0,60.0,dispatched to site,REQ-00145,615.0
+2019-03-03,IT-002,75.0,0.0,opening,opening balance,75.0
+2019-03-30,IT-002,0.0,60.0,dispatched to site,REQ-00011,15.0
+2019-04-06,IT-002,60.0,0.0,restock received,REQ-00014,75.0
+2019-04-28,IT-002,0.0,35.0,dispatched to site,REQ-00044,40.0
+2019-04-28,IT-002,0.0,40.0,dispatched to site,REQ-00045,0.0
+2019-05-04,IT-002,0.0,30.0,dispatched to site,REQ-00056,-30.0
+2019-05-04,IT-002,75.0,0.0,restock received,REQ-00054,45.0
+2019-05-08,IT-002,0.0,20.0,dispatched to site,REQ-00060,25.0
+2019-05-15,IT-002,0.0,1.0,dispatched to site,REQ-00072,24.0
+2019-05-20,IT-002,15.0,0.0,restock received,REQ-00079,39.0
+2019-05-20,IT-002,40.0,0.0,restock received,REQ-00079,79.0
+2019-05-27,IT-002,0.0,1.0,dispatched to site,REQ-00084,78.0
+2019-05-28,IT-002,0.0,35.0,dispatched to site,REQ-00085,43.0
+2019-05-30,IT-002,0.0,4.0,dispatched to site,REQ-00093,39.0
+2019-06-02,IT-002,0.0,39.0,dispatched to site,REQ-00097,0.0
+2019-06-08,IT-002,75.0,0.0,restock received,REQ-00101,75.0
+2019-06-09,IT-002,0.0,1.0,dispatched to site,REQ-00100,74.0
+2019-06-17,IT-002,0.0,3.0,dispatched to site,REQ-00111,71.0
+2019-06-19,IT-002,0.0,65.0,dispatched to site,REQ-00109,6.0
+2019-06-24,IT-002,38.5,0.0,restock received,REQ-00120,44.5
+2019-06-24,IT-002,31.5,0.0,restock received,REQ-00120,76.0
+2019-06-26,IT-002,0.0,2.0,dispatched to site,REQ-00122,74.0
+2019-07-21,IT-002,0.0,35.0,dispatched to site,REQ-00144,39.0
+2019-07-30,IT-002,0.0,30.0,dispatched to site,REQ-00151,9.0
+2019-03-03,IT-003,180.0,0.0,opening,opening balance,180.0
+2019-03-18,IT-003,0.0,5.0,dispatched to site,REQ-00008,175.0
+2019-03-30,IT-003,0.0,65.0,dispatched to site,REQ-00011,110.0
+2019-03-30,IT-003,0.0,10.0,dispatched to site,REQ-00012,100.0
+2019-04-16,IT-003,0.0,9.0,dispatched to site,REQ-00026,91.0
+2019-04-20,IT-003,0.0,4.0,dispatched to site,REQ-00034,87.0
+2019-04-25,IT-003,0.0,1.0,dispatched to site,REQ-00041,86.0
+2019-04-27,IT-003,0.0,35.0,dispatched to site,REQ-00042,51.0
+2019-04-28,IT-003,0.0,51.0,dispatched to site,REQ-00045,0.0
+2019-05-02,IT-003,0.0,24.0,dispatched to site,REQ-00049,-24.0
+2019-05-02,IT-003,0.0,9.0,dispatched to site,REQ-00052,-33.0
+2019-05-02,IT-003,130.0,0.0,restock received,REQ-00048,97.0
+2019-05-14,IT-003,0.0,30.0,dispatched to site,REQ-00058,67.0
+2019-05-20,IT-003,0.0,5.0,dispatched to site,REQ-00069,62.0
+2019-05-23,IT-003,0.0,1.0,dispatched to site,REQ-00086,61.0
+2019-05-28,IT-003,0.0,45.0,dispatched to site,REQ-00085,16.0
+2019-06-01,IT-003,0.0,2.0,dispatched to site,REQ-00095,14.0
+2019-06-01,IT-003,170.0,0.0,restock received,REQ-00094,184.0
+2019-06-03,IT-003,0.0,40.0,dispatched to site,REQ-00099,144.0
+2019-06-08,IT-003,1.0,0.0,stock-take adjustment,ST-007,145.0
+2019-06-09,IT-003,0.0,6.0,dispatched to site,REQ-00106,139.0
+2019-06-17,IT-003,0.0,3.0,dispatched to site,REQ-00111,136.0
+2019-06-18,IT-003,0.0,9.0,dispatched to site,REQ-00115,127.0
+2019-06-19,IT-003,0.0,75.0,dispatched to site,REQ-00109,52.0
+2019-06-22,IT-003,0.0,3.0,dispatched to site,REQ-00119,49.0
+2019-06-24,IT-003,130.0,0.0,restock received,REQ-00120,179.0
+2019-07-08,IT-003,0.0,8.0,dispatched to site,REQ-00133,171.0
+2019-07-18,IT-003,0.0,4.0,dispatched to site,REQ-00143,167.0
+2019-07-20,IT-003,0.0,4.0,dispatched to site,REQ-00145,163.0
+2019-07-21,IT-003,0.0,40.0,dispatched to site,REQ-00146,123.0
+2019-07-30,IT-003,0.0,30.0,dispatched to site,REQ-00151,93.0
+2019-03-03,IT-004,180.0,0.0,opening,opening balance,180.0
+2019-03-05,IT-004,0.0,180.0,dispatched to site,REQ-00001,0.0
+2019-03-11,IT-004,180.0,0.0,restock received,REQ-00003,180.0
+2019-03-12,IT-004,0.0,20.0,dispatched to site,REQ-00002,160.0
+2019-03-16,IT-004,0.0,1.0,stock-take adjustment,ST-001,159.0
+2019-03-18,IT-004,0.0,8.0,dispatched to site,REQ-00008,151.0
+2019-03-27,IT-004,0.0,110.0,dispatched to site,REQ-00010,41.0
+2019-03-30,IT-004,0.0,25.0,dispatched to site,REQ-00012,16.0
+2019-04-02,IT-004,140.0,0.0,restock received,REQ-00013,156.0
+2019-04-07,IT-004,0.0,156.0,dispatched to site,REQ-00015,0.0
+2019-04-18,IT-004,40.0,0.0,restock received,REQ-00022,40.0
+2019-04-18,IT-004,140.0,0.0,restock received,REQ-00022,180.0
+2019-04-20,IT-004,0.0,1.0,dispatched to site,REQ-00019,179.0
+2019-04-20,IT-004,0.0,54.0,dispatched to site,REQ-00021,125.0
+2019-04-20,IT-004,0.0,15.0,dispatched to site,REQ-00029,110.0
+2019-04-20,IT-004,0.0,6.0,dispatched to site,REQ-00034,104.0
+2019-04-27,IT-004,0.0,104.0,dispatched to site,REQ-00043,0.0
+2019-05-02,IT-004,0.0,20.0,dispatched to site,REQ-00052,-20.0
+2019-05-02,IT-004,180.0,0.0,restock received,REQ-00048,160.0
+2019-05-04,IT-004,0.0,16.0,dispatched to site,REQ-00046,144.0
+2019-05-12,IT-004,0.0,45.0,dispatched to site,REQ-00066,99.0
+2019-05-14,IT-004,0.0,99.0,dispatched to site,REQ-00071,0.0
+2019-05-18,IT-004,40.0,0.0,restock received,REQ-00077,40.0
+2019-05-18,IT-004,140.0,0.0,restock received,REQ-00077,180.0
+2019-05-18,IT-004,2.0,0.0,returned from site,REQ-00080,182.0
+2019-05-19,IT-004,0.0,71.0,dispatched to site,REQ-00074,111.0
+2019-05-19,IT-004,1.0,0.0,returned from site,REQ-00082,112.0
+2019-05-20,IT-004,0.0,8.0,dispatched to site,REQ-00069,104.0
+2019-05-23,IT-004,0.0,1.0,dispatched to site,REQ-00086,103.0
+2019-06-09,IT-004,0.0,85.0,dispatched to site,REQ-00103,18.0
+2019-06-09,IT-004,0.0,9.0,dispatched to site,REQ-00106,9.0
+2019-06-13,IT-004,180.0,0.0,restock received,REQ-00108,189.0
+2019-06-18,IT-004,0.0,25.0,dispatched to site,REQ-00115,164.0
+2019-06-25,IT-004,0.0,164.0,dispatched to site,REQ-00123,0.0
+2019-06-30,IT-004,180.0,0.0,restock received,REQ-00126,180.0
+2019-07-01,IT-004,0.0,36.0,dispatched to site,REQ-00125,144.0
+2019-07-02,IT-004,3.0,0.0,returned from site,REQ-00129,147.0
+2019-07-11,IT-004,0.0,15.0,dispatched to site,REQ-00137,132.0
+2019-07-14,IT-004,0.0,110.0,dispatched to site,REQ-00138,22.0
+2019-07-17,IT-004,160.0,0.0,restock received,REQ-00141,182.0
+2019-07-20,IT-004,0.0,6.0,dispatched to site,REQ-00145,176.0
+2019-07-23,IT-004,0.0,2.0,dispatched to site,REQ-00149,174.0
+2019-07-23,IT-004,8.0,0.0,returned from site,REQ-00147,182.0
+2019-03-03,IT-005,180.0,0.0,opening,opening balance,180.0
+2019-03-05,IT-005,0.0,180.0,dispatched to site,REQ-00001,0.0
+2019-03-11,IT-005,180.0,0.0,restock received,REQ-00003,180.0
+2019-03-12,IT-005,0.0,20.0,dispatched to site,REQ-00002,160.0
+2019-03-27,IT-005,0.0,110.0,dispatched to site,REQ-00010,50.0
+2019-04-02,IT-005,130.0,0.0,restock received,REQ-00013,180.0
+2019-04-07,IT-005,0.0,180.0,dispatched to site,REQ-00015,0.0
+2019-04-18,IT-005,50.0,0.0,restock received,REQ-00022,50.0
+2019-04-18,IT-005,130.0,0.0,restock received,REQ-00022,180.0
+2019-04-20,IT-005,0.0,2.0,dispatched to site,REQ-00019,178.0
+2019-04-20,IT-005,0.0,30.0,dispatched to site,REQ-00021,148.0
+2019-04-27,IT-005,0.0,120.0,dispatched to site,REQ-00043,28.0
+2019-05-02,IT-005,160.0,0.0,restock received,REQ-00048,188.0
+2019-05-12,IT-005,0.0,45.0,dispatched to site,REQ-00066,143.0
+2019-05-14,IT-005,0.0,143.0,dispatched to site,REQ-00071,0.0
+2019-05-18,IT-005,70.0,0.0,restock received,REQ-00077,70.0
+2019-05-18,IT-005,110.0,0.0,restock received,REQ-00077,180.0
+2019-05-18,IT-005,3.0,0.0,returned from site,REQ-00080,183.0
+2019-05-19,IT-005,0.0,27.0,dispatched to site,REQ-00074,156.0
+2019-06-09,IT-005,0.0,80.0,dispatched to site,REQ-00103,76.0
+2019-06-25,IT-005,0.0,76.0,dispatched to site,REQ-00123,0.0
+2019-06-30,IT-005,180.0,0.0,restock received,REQ-00126,180.0
+2019-07-01,IT-005,0.0,124.0,dispatched to site,REQ-00125,56.0
+2019-07-02,IT-005,4.0,0.0,returned from site,REQ-00129,60.0
+2019-07-14,IT-005,0.0,60.0,dispatched to site,REQ-00138,0.0
+2019-07-17,IT-005,70.0,0.0,restock received,REQ-00141,70.0
+2019-07-17,IT-005,110.0,0.0,restock received,REQ-00141,180.0
+2019-07-18,IT-005,0.0,50.0,dispatched to site,REQ-00140,130.0
+2019-07-23,IT-005,0.0,1.0,dispatched to site,REQ-00149,129.0
+2019-07-23,IT-005,4.0,0.0,returned from site,REQ-00147,133.0
+2019-03-03,IT-006,4500.0,0.0,opening,opening balance,4500.0
+2019-03-16,IT-006,0.0,1050.0,dispatched to site,REQ-00007,3450.0
+2019-04-08,IT-006,0.0,480.0,dispatched to site,REQ-00020,2970.0
+2019-04-17,IT-006,0.0,550.0,dispatched to site,REQ-00023,2420.0
+2019-04-18,IT-006,0.0,1150.0,dispatched to site,REQ-00033,1270.0
+2019-04-23,IT-006,0.0,65.0,dispatched to site,REQ-00039,1205.0
+2019-04-24,IT-006,3250.0,0.0,restock received,REQ-00036,4455.0
+2019-05-04,IT-006,0.0,230.0,dispatched to site,REQ-00053,4225.0
+2019-05-13,IT-006,0.0,530.0,dispatched to site,REQ-00063,3695.0
+2019-05-16,IT-006,0.0,630.0,dispatched to site,REQ-00075,3065.0
+2019-05-18,IT-006,17.0,0.0,returned from site,REQ-00080,3082.0
+2019-05-27,IT-006,0.0,210.0,dispatched to site,REQ-00087,2872.0
+2019-05-28,IT-006,0.0,910.0,dispatched to site,REQ-00090,1962.0
+2019-06-09,IT-006,0.0,270.0,dispatched to site,REQ-00102,1692.0
+2019-06-17,IT-006,0.0,55.0,dispatched to site,REQ-00112,1637.0
+2019-06-29,IT-006,0.0,410.0,dispatched to site,REQ-00124,1227.0
+2019-07-02,IT-006,22.0,0.0,returned from site,REQ-00129,1249.0
+2019-07-03,IT-006,3300.0,0.0,restock received,REQ-00128,4549.0
+2019-07-06,IT-006,0.0,44.0,stock-take adjustment,ST-009,4505.0
+2019-07-08,IT-006,7.0,0.0,returned from site,REQ-00134,4512.0
+2019-07-11,IT-006,0.0,1050.0,dispatched to site,REQ-00132,3462.0
+2019-07-17,IT-006,0.0,430.0,dispatched to site,REQ-00142,3032.0
+2019-07-20,IT-006,0.0,56.0,stock-take adjustment,ST-010,2976.0
+2019-07-28,IT-006,0.0,530.0,dispatched to site,REQ-00150,2446.0
+2019-03-03,IT-007,900.0,0.0,opening,opening balance,900.0
+2019-04-08,IT-007,0.0,480.0,dispatched to site,REQ-00020,420.0
+2019-05-04,IT-007,0.0,230.0,dispatched to site,REQ-00053,190.0
+2019-05-09,IT-007,710.0,0.0,restock received,REQ-00057,900.0
+2019-05-13,IT-007,0.0,530.0,dispatched to site,REQ-00063,370.0
+2019-06-09,IT-007,0.0,270.0,dispatched to site,REQ-00102,100.0
+2019-06-13,IT-007,800.0,0.0,restock received,REQ-00108,900.0
+2019-06-17,IT-007,0.0,60.0,dispatched to site,REQ-00112,840.0
+2019-07-08,IT-007,5.0,0.0,returned from site,REQ-00134,845.0
+2019-07-17,IT-007,0.0,430.0,dispatched to site,REQ-00142,415.0
+2019-07-20,IT-007,0.0,7.0,stock-take adjustment,ST-010,408.0
+2019-07-23,IT-007,14.0,0.0,returned from site,REQ-00147,422.0
+2019-03-03,IT-008,4500.0,0.0,opening,opening balance,4500.0
+2019-03-16,IT-008,0.0,20.0,stock-take adjustment,ST-001,4480.0
+2019-03-30,IT-008,0.0,2550.0,dispatched to site,REQ-00012,1930.0
+2019-04-13,IT-008,0.0,5.0,stock-take adjustment,ST-003,1925.0
+2019-04-21,IT-008,0.0,780.0,dispatched to site,REQ-00035,1145.0
+2019-04-27,IT-008,3400.0,0.0,restock received,REQ-00040,4545.0
+2019-04-29,IT-008,0.0,2200.0,dispatched to site,REQ-00047,2345.0
+2019-05-16,IT-008,0.0,300.0,dispatched to site,REQ-00076,2045.0
+2019-05-19,IT-008,45.0,0.0,returned from site,REQ-00082,2090.0
+2019-06-10,IT-008,32.0,0.0,returned from site,REQ-00105,2122.0
+2019-06-18,IT-008,0.0,2122.0,dispatched to site,REQ-00115,0.0
+2019-06-22,IT-008,4500.0,0.0,restock received,REQ-00118,4500.0
+2019-06-22,IT-008,0.0,83.0,stock-take adjustment,ST-008,4417.0
+2019-06-23,IT-008,0.0,428.0,dispatched to site,REQ-00117,3989.0
+2019-07-17,IT-008,0.0,790.0,dispatched to site,REQ-00139,3199.0
+2019-03-03,IT-009,60.0,0.0,opening,opening balance,60.0
+2019-03-18,IT-009,0.0,50.0,dispatched to site,REQ-00008,10.0
+2019-03-25,IT-009,50.0,0.0,restock received,REQ-00009,60.0
+2019-04-11,IT-009,0.0,15.0,dispatched to site,REQ-00016,45.0
+2019-04-20,IT-009,0.0,40.0,dispatched to site,REQ-00034,5.0
+2019-04-29,IT-009,55.0,0.0,restock received,REQ-00038,60.0
+2019-05-11,IT-009,0.0,2.0,dispatched to site,REQ-00059,58.0
+2019-05-11,IT-009,0.0,1.0,stock-take adjustment,ST-005,57.0
+2019-05-19,IT-009,3.0,0.0,returned from site,REQ-00082,60.0
+2019-06-09,IT-009,0.0,60.0,dispatched to site,REQ-00106,0.0
+2019-06-13,IT-009,15.0,0.0,restock received,REQ-00108,15.0
+2019-06-13,IT-009,45.0,0.0,restock received,REQ-00108,60.0
+2019-07-02,IT-009,0.0,15.0,dispatched to site,REQ-00130,45.0
+2019-07-20,IT-009,0.0,40.0,dispatched to site,REQ-00145,5.0
+2019-07-24,IT-009,55.0,0.0,restock received,REQ-00148,60.0
+2019-03-03,IT-010,3000.0,0.0,opening,opening balance,3000.0
+2019-03-16,IT-010,0.0,260.0,dispatched to site,REQ-00007,2740.0
+2019-03-30,IT-010,0.0,31.0,stock-take adjustment,ST-002,2709.0
+2019-04-17,IT-010,0.0,140.0,dispatched to site,REQ-00023,2569.0
+2019-04-18,IT-010,0.0,280.0,dispatched to site,REQ-00033,2289.0
+2019-04-23,IT-010,0.0,15.0,dispatched to site,REQ-00039,2274.0
+2019-04-27,IT-010,7.0,0.0,stock-take adjustment,ST-004,2281.0
+2019-05-11,IT-010,3.0,0.0,stock-take adjustment,ST-005,2284.0
+2019-05-14,IT-010,0.0,150.0,dispatched to site,REQ-00070,2134.0
+2019-05-18,IT-010,5.0,0.0,returned from site,REQ-00080,2139.0
+2019-05-27,IT-010,0.0,75.0,dispatched to site,REQ-00087,2064.0
+2019-05-28,IT-010,0.0,230.0,dispatched to site,REQ-00090,1834.0
+2019-06-29,IT-010,0.0,110.0,dispatched to site,REQ-00124,1724.0
+2019-07-02,IT-010,7.0,0.0,returned from site,REQ-00129,1731.0
+2019-07-11,IT-010,0.0,260.0,dispatched to site,REQ-00132,1471.0
+2019-07-23,IT-010,6.0,0.0,returned from site,REQ-00147,1477.0
+2019-07-28,IT-010,0.0,140.0,dispatched to site,REQ-00150,1337.0
+2019-03-03,IT-011,1800.0,0.0,opening,opening balance,1800.0
+2019-04-08,IT-011,0.0,1050.0,dispatched to site,REQ-00020,750.0
+2019-04-30,IT-011,0.0,510.0,dispatched to site,REQ-00050,240.0
+2019-05-04,IT-011,1600.0,0.0,restock received,REQ-00055,1840.0
+2019-05-13,IT-011,0.0,1200.0,dispatched to site,REQ-00063,640.0
+2019-06-10,IT-011,0.0,640.0,dispatched to site,REQ-00104,0.0
+2019-06-16,IT-011,1800.0,0.0,restock received,REQ-00110,1800.0
+2019-06-18,IT-011,0.0,40.0,dispatched to site,REQ-00114,1760.0
+2019-07-08,IT-011,13.0,0.0,returned from site,REQ-00134,1773.0
+2019-07-17,IT-011,0.0,940.0,dispatched to site,REQ-00142,833.0
+2019-07-23,IT-011,21.0,0.0,returned from site,REQ-00147,854.0
+2019-03-03,IT-012,180.0,0.0,opening,opening balance,180.0
+2019-03-11,IT-012,0.0,180.0,dispatched to site,REQ-00004,0.0
+2019-03-16,IT-012,180.0,0.0,restock received,REQ-00006,180.0
+2019-03-17,IT-012,0.0,20.0,dispatched to site,REQ-00005,160.0
+2019-04-07,IT-012,0.0,100.0,dispatched to site,REQ-00017,60.0
+2019-04-15,IT-012,0.0,60.0,dispatched to site,REQ-00025,0.0
+2019-04-18,IT-012,180.0,0.0,restock received,REQ-00031,180.0
+2019-04-20,IT-012,0.0,75.0,dispatched to site,REQ-00027,105.0
+2019-04-20,IT-012,0.0,105.0,dispatched to site,REQ-00028,0.0
+2019-04-29,IT-012,180.0,0.0,restock received,REQ-00038,180.0
+2019-04-30,IT-012,0.0,65.0,dispatched to site,REQ-00037,115.0
+2019-05-09,IT-012,0.0,115.0,dispatched to site,REQ-00062,0.0
+2019-05-14,IT-012,180.0,0.0,restock received,REQ-00068,180.0
+2019-05-15,IT-012,0.0,25.0,dispatched to site,REQ-00064,155.0
+2019-05-19,IT-012,0.0,100.0,dispatched to site,REQ-00081,55.0
+2019-05-27,IT-012,130.0,0.0,restock received,REQ-00083,185.0
+2019-05-30,IT-012,0.0,185.0,dispatched to site,REQ-00092,0.0
+2019-06-05,IT-012,180.0,0.0,restock received,REQ-00098,180.0
+2019-06-06,IT-012,0.0,35.0,dispatched to site,REQ-00096,145.0
+2019-06-08,IT-012,0.0,1.0,stock-take adjustment,ST-007,144.0
+2019-06-19,IT-012,0.0,110.0,dispatched to site,REQ-00116,34.0
+2019-06-19,IT-012,5.0,0.0,returned from site,REQ-00113,39.0
+2019-06-24,IT-012,150.0,0.0,restock received,REQ-00120,189.0
+2019-06-30,IT-012,0.0,85.0,dispatched to site,REQ-00127,104.0
+2019-07-10,IT-012,6.0,0.0,returned from site,REQ-00136,110.0

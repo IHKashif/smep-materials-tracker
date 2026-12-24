@@ -1,0 +1,57 @@
+project_no,activity_id,activity,unit,planned_qty,weight_pct,done_qty,activity_pct,contribution_pct,overrun
+SMEP-P-001,SMEP-P-001-A1,Channel excavation,m3,1200,18,1200.0,100.0,18.0,False
+SMEP-P-001,SMEP-P-001-A2,Gabion wall installation,m,300,72,300.0,100.0,72.0,False
+SMEP-P-001,SMEP-P-001-A3,Geo-bag slope protection,m2,800,8,799.9,100.0,8.0,False
+SMEP-P-001,SMEP-P-001-A4,Site clean-up,m2,2000,2,1999.9,100.0,2.0,False
+SMEP-P-002,SMEP-P-002-A1,Earthwork and levelling,m3,720,7,720.0,100.0,7.0,False
+SMEP-P-002,SMEP-P-002-A2,Brick chip sub-base,m3,360,35,360.0,100.0,35.0,False
+SMEP-P-002,SMEP-P-002-A3,Herringbone brick paving,m2,2400,52,2400.0,100.0,52.0,False
+SMEP-P-002,SMEP-P-002-A4,Edge strip,m,800,6,800.0,100.0,6.0,False
+SMEP-P-003,SMEP-P-003-A1,Excavation,m3,400,13,400.0,100.0,13.0,False
+SMEP-P-003,SMEP-P-003-A2,Culvert pipe laying,m,60,35,60.0,100.0,35.0,False
+SMEP-P-003,SMEP-P-003-A3,Reinforced concrete headwall,m3,40,45,40.0,100.0,45.0,False
+SMEP-P-003,SMEP-P-003-A4,Backfill and compaction,m3,300,7,299.9,100.0,7.0,False
+SMEP-P-004,SMEP-P-004-A1,Land clearing,m2,7200,7,7355.8,102.2,7.0,True
+SMEP-P-004,SMEP-P-004-A2,Cut and fill,m3,2250,48,2308.5,102.6,48.0,True
+SMEP-P-004,SMEP-P-004-A3,Slope stabilisation (bamboo and geotextile),m2,1350,39,1350.0,100.0,39.0,False
+SMEP-P-004,SMEP-P-004-A4,Compaction,m2,5400,6,5399.9,100.0,6.0,False
+SMEP-P-005,SMEP-P-005-A1,Channel excavation,m3,1440,18,1440.0,100.0,18.0,False
+SMEP-P-005,SMEP-P-005-A2,Gabion wall installation,m,360,72,360.0,100.0,72.0,False
+SMEP-P-005,SMEP-P-005-A3,Geo-bag slope protection,m2,960,8,959.9,100.0,8.0,False
+SMEP-P-005,SMEP-P-005-A4,Site clean-up,m2,2400,2,2400.0,100.0,2.0,False
+SMEP-P-006,SMEP-P-006-A1,Earthwork and levelling,m3,900,7,900.0,100.0,7.0,False
+SMEP-P-006,SMEP-P-006-A2,Brick chip sub-base,m3,450,35,449.9,100.0,34.99,False
+SMEP-P-006,SMEP-P-006-A3,Herringbone brick paving,m2,3000,52,3000.0,100.0,52.0,False
+SMEP-P-006,SMEP-P-006-A4,Edge strip,m,1000,6,1000.0,100.0,6.0,False
+SMEP-P-007,SMEP-P-007-A1,Excavation,m3,280,13,279.9,100.0,13.0,False
+SMEP-P-007,SMEP-P-007-A2,Culvert pipe laying,m,40,33,40.0,100.0,33.0,False
+SMEP-P-007,SMEP-P-007-A3,Reinforced concrete headwall,m3,30,47,29.9,99.7,46.84,False
+SMEP-P-007,SMEP-P-007-A4,Backfill and compaction,m3,210,7,210.0,100.0,7.0,False
+SMEP-P-008,SMEP-P-008-A1,Land clearing,m2,8800,7,8799.9,100.0,7.0,False
+SMEP-P-008,SMEP-P-008-A2,Cut and fill,m3,2750,48,2749.9,100.0,48.0,False
+SMEP-P-008,SMEP-P-008-A3,Slope stabilisation (bamboo and geotextile),m2,1650,39,1650.0,100.0,39.0,False
+SMEP-P-008,SMEP-P-008-A4,Compaction,m2,6600,1,6600.0,100.0,1.0,False
+SMEP-P-009,SMEP-P-009-A1,Channel excavation,m3,960,18,960.0,100.0,18.0,False
+SMEP-P-009,SMEP-P-009-A2,Gabion wall installation,m,240,72,239.9,100.0,71.97,False
+SMEP-P-009,SMEP-P-009-A3,Geo-bag slope protection,m2,640,8,646.1,101.0,8.0,False
+SMEP-P-009,SMEP-P-009-A4,Site clean-up,m2,1600,2,1600.0,100.0,2.0,False
+SMEP-P-010,SMEP-P-010-A1,Earthwork and levelling,m3,810,7,809.9,100.0,7.0,False
+SMEP-P-010,SMEP-P-010-A2,Brick chip sub-base,m3,400,35,400.0,100.0,35.0,False
+SMEP-P-010,SMEP-P-010-A3,Herringbone brick paving,m2,2700,52,1818.3,67.3,35.02,False
+SMEP-P-010,SMEP-P-010-A4,Edge strip,m,900,6,236.2,26.2,1.57,False
+SMEP-P-011,SMEP-P-011-A1,Excavation,m3,440,14,440.0,100.0,14.0,False
+SMEP-P-011,SMEP-P-011-A2,Culvert pipe laying,m,70,38,70.0,100.0,38.0,False
+SMEP-P-011,SMEP-P-011-A3,Reinforced concrete headwall,m3,40,41,37.5,93.8,38.44,False
+SMEP-P-011,SMEP-P-011-A4,Backfill and compaction,m3,330,7,155.0,47.0,3.29,False
+SMEP-P-012,SMEP-P-012-A1,Channel excavation,m3,1200,18,1200.0,100.0,18.0,False
+SMEP-P-012,SMEP-P-012-A2,Gabion wall installation,m,300,72,300.0,100.0,72.0,False
+SMEP-P-012,SMEP-P-012-A3,Geo-bag slope protection,m2,800,8,399.8,50.0,4.0,False
+SMEP-P-012,SMEP-P-012-A4,Site clean-up,m2,2000,2,0.0,0.0,0.0,False
+SMEP-P-013,SMEP-P-013-A1,Land clearing,m2,6400,7,6400.0,100.0,7.0,False
+SMEP-P-013,SMEP-P-013-A2,Cut and fill,m3,2000,48,1112.7,55.6,26.7,False
+SMEP-P-013,SMEP-P-013-A3,Slope stabilisation (bamboo and geotextile),m2,1200,39,0.0,0.0,0.0,False
+SMEP-P-013,SMEP-P-013-A4,Compaction,m2,4800,6,0.0,0.0,0.0,False
+SMEP-P-014,SMEP-P-014-A1,Excavation,m3,360,13,196.3,54.5,7.09,False
+SMEP-P-014,SMEP-P-014-A2,Culvert pipe laying,m,50,32,9.3,18.6,5.95,False
+SMEP-P-014,SMEP-P-014-A3,Reinforced concrete headwall,m3,40,48,0.0,0.0,0.0,False
+SMEP-P-014,SMEP-P-014-A4,Backfill and compaction,m3,270,7,0.0,0.0,0.0,False

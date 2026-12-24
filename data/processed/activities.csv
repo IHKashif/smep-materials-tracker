@@ -1,0 +1,57 @@
+project_no,activity_id,activity,unit,planned_qty,weight_pct
+SMEP-P-001,SMEP-P-001-A1,Channel excavation,m3,1200,18
+SMEP-P-001,SMEP-P-001-A2,Gabion wall installation,m,300,72
+SMEP-P-001,SMEP-P-001-A3,Geo-bag slope protection,m2,800,8
+SMEP-P-001,SMEP-P-001-A4,Site clean-up,m2,2000,2
+SMEP-P-002,SMEP-P-002-A1,Earthwork and levelling,m3,720,7
+SMEP-P-002,SMEP-P-002-A2,Brick chip sub-base,m3,360,35
+SMEP-P-002,SMEP-P-002-A3,Herringbone brick paving,m2,2400,52
+SMEP-P-002,SMEP-P-002-A4,Edge strip,m,800,6
+SMEP-P-003,SMEP-P-003-A1,Excavation,m3,400,13
+SMEP-P-003,SMEP-P-003-A2,Culvert pipe laying,m,60,35
+SMEP-P-003,SMEP-P-003-A3,Reinforced concrete headwall,m3,40,45
+SMEP-P-003,SMEP-P-003-A4,Backfill and compaction,m3,300,7
+SMEP-P-004,SMEP-P-004-A1,Land clearing,m2,7200,7
+SMEP-P-004,SMEP-P-004-A2,Cut and fill,m3,2250,48
+SMEP-P-004,SMEP-P-004-A3,Slope stabilisation (bamboo and geotextile),m2,1350,39
+SMEP-P-004,SMEP-P-004-A4,Compaction,m2,5400,6
+SMEP-P-005,SMEP-P-005-A1,Channel excavation,m3,1440,18
+SMEP-P-005,SMEP-P-005-A2,Gabion wall installation,m,360,72
+SMEP-P-005,SMEP-P-005-A3,Geo-bag slope protection,m2,960,8
+SMEP-P-005,SMEP-P-005-A4,Site clean-up,m2,2400,2
+SMEP-P-006,SMEP-P-006-A1,Earthwork and levelling,m3,900,7
+SMEP-P-006,SMEP-P-006-A2,Brick chip sub-base,m3,450,35
+SMEP-P-006,SMEP-P-006-A3,Herringbone brick paving,m2,3000,52
+SMEP-P-006,SMEP-P-006-A4,Edge strip,m,1000,6
+SMEP-P-007,SMEP-P-007-A1,Excavation,m3,280,13
+SMEP-P-007,SMEP-P-007-A2,Culvert pipe laying,m,40,33
+SMEP-P-007,SMEP-P-007-A3,Reinforced concrete headwall,m3,30,47
+SMEP-P-007,SMEP-P-007-A4,Backfill and compaction,m3,210,7
+SMEP-P-008,SMEP-P-008-A1,Land clearing,m2,8800,7
+SMEP-P-008,SMEP-P-008-A2,Cut and fill,m3,2750,48
+SMEP-P-008,SMEP-P-008-A3,Slope stabilisation (bamboo and geotextile),m2,1650,39
+SMEP-P-008,SMEP-P-008-A4,Compaction,m2,6600,1
+SMEP-P-009,SMEP-P-009-A1,Channel excavation,m3,960,18
+SMEP-P-009,SMEP-P-009-A2,Gabion wall installation,m,240,72
+SMEP-P-009,SMEP-P-009-A3,Geo-bag slope protection,m2,640,8
+SMEP-P-009,SMEP-P-009-A4,Site clean-up,m2,1600,2
+SMEP-P-010,SMEP-P-010-A1,Earthwork and levelling,m3,810,7
+SMEP-P-010,SMEP-P-010-A2,Brick chip sub-base,m3,400,35
+SMEP-P-010,SMEP-P-010-A3,Herringbone brick paving,m2,2700,52
+SMEP-P-010,SMEP-P-010-A4,Edge strip,m,900,6
+SMEP-P-011,SMEP-P-011-A1,Excavation,m3,440,14
+SMEP-P-011,SMEP-P-011-A2,Culvert pipe laying,m,70,38
+SMEP-P-011,SMEP-P-011-A3,Reinforced concrete headwall,m3,40,41
+SMEP-P-011,SMEP-P-011-A4,Backfill and compaction,m3,330,7
+SMEP-P-012,SMEP-P-012-A1,Channel excavation,m3,1200,18
+SMEP-P-012,SMEP-P-012-A2,Gabion wall installation,m,300,72
+SMEP-P-012,SMEP-P-012-A3,Geo-bag slope protection,m2,800,8
+SMEP-P-012,SMEP-P-012-A4,Site clean-up,m2,2000,2
+SMEP-P-013,SMEP-P-013-A1,Land clearing,m2,6400,7
+SMEP-P-013,SMEP-P-013-A2,Cut and fill,m3,2000,48
+SMEP-P-013,SMEP-P-013-A3,Slope stabilisation (bamboo and geotextile),m2,1200,39
+SMEP-P-013,SMEP-P-013-A4,Compaction,m2,4800,6
+SMEP-P-014,SMEP-P-014-A1,Excavation,m3,360,13
+SMEP-P-014,SMEP-P-014-A2,Culvert pipe laying,m,50,32
+SMEP-P-014,SMEP-P-014-A3,Reinforced concrete headwall,m3,40,48
+SMEP-P-014,SMEP-P-014-A4,Backfill and compaction,m3,270,7
