@@ -83,7 +83,7 @@ def build(docs: Path, as_of: date, t: dict, o: dict, digest: str, manifest: pd.D
     prow = []
     for r in pr.itertuples():
         mark = f'<i class="mark" style="left:{r.time_elapsed_pct}%" title="Time elapsed {r.time_elapsed_pct}%"></i>' if r.status != "completed" else ""
-        slip = f" by {int(r.slip_days)} days" if r.status == "completed" and r.slip_days > 0 else ""
+        slip = f" by {int(r.slip_days)} day{'s' if r.slip_days != 1 else ''}" if r.status == "completed" and r.slip_days > 0 else ""
         prow.append(
             f"<tr><td class='name'><b>{e(r.project_no)}</b><br><span class='sub'>{e(r.name)}</span></td>"
             f"<td><div class='prog'><span style='width:{min(r.pct_complete, 100)}%'></span>{mark}</div>"
