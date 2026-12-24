@@ -45,7 +45,7 @@ const bdt = v => v >= 1e6 ? `BDT ${(v / 1e6).toFixed(2)}M` : `BDT ${Math.round(v
 const dfmt = s => s ? new Date(s + "T00:00:00Z").toLocaleDateString("en-GB", {day: "numeric", month: "short", year: "numeric", timeZone: "UTC"}) : "";
 const chip = (t, k = "info") => `<span class="chip ${k}">${esc(t)}</span>`;
 const item = id => S.items.find(i => i.item_id === id) || {name: id + " (unknown item)", unit: "", unit_price_bdt: 0, category: "material"};
-const qtyu = (v, unit) => /^\d/.test(unit) ? `${n(v)} x ${unit}` : `${n(v)} ${unit}`;
+const qtyu = (v, unit) => /^\d/.test(unit) ? `${n(v)} x ${unit}` : `${n(v)} ${unit === "bag" && +v !== 1 ? "bags" : unit}`;
 const user = e => S.users.find(u => u.email === e) || {name: e, role: "", projects: []};
 const uname = e => e === "system" ? "System" : user(e).name;
 const proj = no => S.projects.find(p => p.project_no === no);
@@ -161,7 +161,7 @@ function render() {
   <main class="wrap">
     ${flash ? `<div class="flash ${flash[1]}" role="status">${esc(flash[0])}</div>` : ""}
     ${body}
-    <p class="sub" style="margin-top:28px">Fictional data, saved in this browser only. <button class="sm" data-act="reset">Reset demo</button>
+    <p class="sub" style="margin-top:28px">Fictional data, saved in this browser only. Not affiliated with IOM, UNHCR or WFP. <button class="sm" data-act="reset">Reset demo</button>
     · <a href="../index.html">Pipeline dashboard</a> · <a href="https://github.com/IHKashif/smep-materials-tracker">Code on GitHub</a></p>
   </main>`;
   flash = null;
@@ -169,7 +169,7 @@ function render() {
 
 function loginPage() {
   return `<div class="login">
-  <p class="sub">SMEP Materials Tracker · interactive demo · fictional data</p>
+  <p class="sub">SMEP Materials Tracker · interactive demo · fictional data · portfolio project by Ilhamul Huq, not affiliated with IOM, UNHCR or WFP</p>
   <h1>Sign in as one of the SMEP roles</h1>
   <p>This is a working mini version of the materials and project tracker used on the Site Maintenance and Engineering Project in Cox's Bazar.
   Each email opens a different role with its own dashboard and functions. No password is needed.</p>
